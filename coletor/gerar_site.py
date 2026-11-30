@@ -147,6 +147,76 @@ def carregar():
     itens.sort(key=lambda x: x["data"], reverse=True)
     return itens
 
+# ---------- Apoiadores (patrocinadores) ----------
+def apoiadores():
+    """Patrocinadores ativos e dentro da validade (cadastrados no painel, pasta conteudo/patrocinadores)."""
+    hoje = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).date().isoformat()
+    out = []
+    for p in glob.glob(os.path.join(RAIZ, "conteudo", "patrocinadores", "*.md")):
+        m = ler_md(p)
+        if str(m.get("ativo", "true")).lower() in ("false", "não", "nao", "0") or not m.get("logo"):
+            continue
+        val = str(m.get("validade") or "")[:10]
+        if val and val < hoje:
+            continue
+        try:
+            ordem = float(m.get("ordem") or 50)
+        except ValueError:
+            ordem = 50
+        out.append((ordem, str(m.get("nome") or ""), m))
+    return [m for _o, _n, m in sorted(out, key=lambda x: (x[0], x[1].lower()))]
+
+def faixa_apoiadores():
+    L = apoiadores()
+    if not L:
+        return ""
+    def item(m):
+        img = f'<img src="{e(m["logo"])}" alt="{e(m.get("nome"))}" loading="lazy" width="160" height="160">'
+        link = str(m.get("link") or "").strip()
+        return (f'<li><a href="{e(link)}" target="_blank" rel="noopener sponsored" title="{e(m.get("nome"))}">{img}</a></li>' if link
+                else f'<li title="{e(m.get("nome"))}">{img}</li>')
+    return f"""<section class="apoiadores" aria-label="Apoiadores do {NOME}"><div class="wrap">
+<div class="ap-cab"><h2>Apoiadores do {NOME}</h2><a href="/apoie">Quer apoiar? Saiba como →</a></div>
+<ul>{''.join(item(m) for m in L)}</ul>
+<p>Os apoiadores ajudam a manter o projeto no ar e não interferem nos dados nem nas notícias.</p>
+</div></section>"""
+
+def apoiadores_na_camara():
+    p = os.path.join(RAIZ, "site", "camara", "index.html")
+    h = open(p, encoding="utf-8").read()
+    novo = re.sub(r"<!--apoiadores-->.*?<!--/apoiadores-->", lambda m: "<!--apoiadores-->" + faixa_apoiadores() + "<!--/apoiadores-->", h, flags=re.S)
+    if novo != h:
+        open(p, "w", encoding="utf-8").write(novo)
+
+def pagina_apoie():
+    L = apoiadores()
+    logos = "".join(f'<li title="{e(m.get("nome"))}"><img src="{e(m["logo"])}" alt="{e(m.get("nome"))}" loading="lazy" width="160" height="160"></li>' for m in L)
+    redes = " · ".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in REDES)
+    corpo = f"""<section class="cab-lista"><span class="eyebrow" style="color:var(--accent)">Apoie o projeto</span>
+<h1>Apoie o {NOME}</h1>
+<p>O {NOME} é um projeto independente que mostra, em linguagem simples, para onde vai o dinheiro público de Itanhaém: Câmara, Prefeitura, Previdência dos servidores, associações que recebem verba pública, pagamentos por decisão da Justiça e alertas do Tribunal de Contas. Tudo com dados oficiais e gratuito para qualquer morador.</p></section>
+<div class="tiles-p">
+<div><b>6</b><span>raio-x do poder público, atualizados todo dia por robô</span></div>
+<div><b>100%</b><span>dados oficiais, com link para cada documento</span></div>
+<div><b>Grátis</b><span>para o cidadão, sem cadastro</span></div>
+</div>
+<section class="prose-p"><h2>Onde a sua marca aparece</h2>
+<ul>
+<li><b>No site:</b> na faixa de apoiadores, no rodapé de <b>todas as páginas</b> (notícias, Câmara, Prefeitura, Previdência), com link para o seu WhatsApp, Instagram ou site.</li>
+<li><b>Nas redes sociais:</b> no rodapé das artes e vídeos publicados no Instagram, Facebook, YouTube e TikTok.</li>
+</ul>
+<h2>Nossas regras (para manter a credibilidade)</h2>
+<ul>
+<li>Não aceitamos apoio de <b>partidos políticos, candidatos ou órgãos públicos</b>.</li>
+<li>O apoio <b>não muda nenhum dado</b> nem nenhuma notícia. Os números vêm dos portais oficiais e são conferidos por robô.</li>
+<li>Antes de aceitar, conferimos se a empresa recebe pagamentos da Prefeitura ou da Câmara e informamos isso com transparência.</li>
+</ul>
+<h2>Fale com a gente</h2>
+<p>E-mail: <a href="mailto:movimentotransparenciaitanhaem@gmail.com">movimentotransparenciaitanhaem@gmail.com</a><br>Redes: {redes}</p>
+</section>
+{f'<section class="graf"><h2>Quem já apoia</h2><div class="apoiadores ap-pagina"><ul>{logos}</ul></div></section>' if logos else ''}"""
+    return pagina(f"Apoie o projeto | {NOME}", corpo, "/apoie", f"Como apoiar o {NOME}: sua marca no site e nas redes, com regras claras de independência.")
+
 # ---------- pedaços de página ----------
 def cabecalho(ativo=""):
     links = [("/", "Início"), ("/noticias", "Notícias"), ("/camara/", "Câmara"), ("/prefeitura/", "Prefeitura"),
@@ -158,7 +228,7 @@ def cabecalho(ativo=""):
 
 def rodape():
     redes = " · ".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in REDES)
-    return f"""<footer class="rodape-site"><div class="wrap">
+    return faixa_apoiadores() + f"""<footer class="rodape-site"><div class="wrap">
   <img src="/marca/transparencia-itanhaem.png" alt="{NOME}" width="500" height="140" loading="lazy">
   <p><b>{NOME}</b>: notícias e fiscalização do poder público de Itanhaém-SP. Projeto independente, sem ligação com a Prefeitura, a Câmara ou partidos.</p>
   <p>{redes}</p>
@@ -888,6 +958,8 @@ def main():
     if comp:
         gravar("prefeitura/compras/index.html", comp); caminhos.append("/prefeitura/compras/")
     alertas_na_camara()
+    apoiadores_na_camara()
+    gravar("apoie/index.html", pagina_apoie()); caminhos.append("/apoie")
     jus = pagina_justica()
     if jus:
         gravar("prefeitura/justica/index.html", jus); caminhos.append("/prefeitura/justica/")

@@ -9,6 +9,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
+:root{--amarelo:#f5c400}
+.apoiadores{border-radius:14px;background:var(--amarelo);color:#0e1a20;padding:16px;margin-top:28px}
+.apoiadores .ap-cab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.apoiadores h2{margin:0;font-family:var(--f-display);font-size:1.05rem;color:#0e1a20}
+.apoiadores .ap-cab a{color:#0e1a20;font-weight:800;font-size:.9rem}
+.apoiadores ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.apoiadores li{background:#fff;border-radius:6px;overflow:hidden;width:96px;height:96px;display:flex;flex:none}
+@media (max-width:560px){.apoiadores li{width:calc((100% - 24px)/4);height:auto;aspect-ratio:1/1}}
+.apoiadores li a{display:flex;width:100%}
+.apoiadores img{width:100%;height:100%;object-fit:contain;display:block}
+.apoiadores p{margin:10px 0 0;font-size:.8rem;color:#3a3200}
+.ap-pagina{margin:0;border-radius:14px;padding:12px}
+
 .alerta-tce{border:2px solid var(--signal);border-left-width:8px;border-radius:14px;background:color-mix(in srgb,var(--signal) 7%,var(--card));padding:14px 16px;margin:14px 0;display:grid;gap:8px;min-width:0}
 .alerta-tce h2{margin:0;color:var(--signal);font-family:var(--f-display);font-size:1.15rem;line-height:1.25}
 .alerta-tce p{margin:0}
@@ -278,6 +291,11 @@ main section{scroll-margin-top:120px}
   <!--alertas-tce--><!--/alertas-tce-->
   <main id="app"><p class="loading">Carregando os dados da Câmara…</p></main>
 
+  <!--apoiadores--><section class="apoiadores" aria-label="Apoiadores do Transparência Itanhaém"><div class="wrap">
+<div class="ap-cab"><h2>Apoiadores do Transparência Itanhaém</h2><a href="/apoie">Quer apoiar? Saiba como →</a></div>
+<ul><li title="Duxão Lava Carros"><img src="/uploads/patrocinadores/duxao-lava-carros.png" alt="Duxão Lava Carros" loading="lazy" width="160" height="160"></li><li title="Guincho Duxão"><img src="/uploads/patrocinadores/guincho-duxao.png" alt="Guincho Duxão" loading="lazy" width="160" height="160"></li><li title="Harpia"><img src="/uploads/patrocinadores/harpia.png" alt="Harpia" loading="lazy" width="160" height="160"></li><li title="Ita Lub Troca de Óleo"><img src="/uploads/patrocinadores/ita-lub.png" alt="Ita Lub Troca de Óleo" loading="lazy" width="160" height="160"></li><li title="Odontologia Escobar"><img src="/uploads/patrocinadores/odontologia-escobar.png" alt="Odontologia Escobar" loading="lazy" width="160" height="160"></li><li title="Villa Gastrobeer"><img src="/uploads/patrocinadores/villa-gastrobeer.png" alt="Villa Gastrobeer" loading="lazy" width="160" height="160"></li><li title="Conecta Litoral"><img src="/uploads/patrocinadores/conecta-litoral.png" alt="Conecta Litoral" loading="lazy" width="160" height="160"></li><li title="W1nner Digital Marketing"><img src="/uploads/patrocinadores/winner-digital.png" alt="W1nner Digital Marketing" loading="lazy" width="160" height="160"></li></ul>
+<p>Os apoiadores ajudam a manter o projeto no ar e não interferem nos dados nem nas notícias.</p>
+</div></section><!--/apoiadores-->
   <footer>
     <div class="rodape-ti">
       <a href="/"><img src="/marca/transparencia-itanhaem.png" alt="Transparência Itanhaém" width="500" height="140" loading="lazy"></a>

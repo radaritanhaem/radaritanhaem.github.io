@@ -246,3 +246,15 @@ table.t tbody tr:hover{background:var(--soft)}
 .alerta-tce ul.visor b{color:var(--signal);font-variant-numeric:tabular-nums}
 .alerta-tce .quando{display:block;font-size:.85rem;color:var(--muted);overflow-wrap:anywhere}
 .alerta-tce .nota{font-size:.85rem;color:var(--muted)}
+/* faixa de apoiadores (patrocinadores) */
+.apoiadores{background:var(--amarelo);color:#0e1a20;padding:18px 0 14px;margin-top:28px}
+.apoiadores .ap-cab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.apoiadores h2{margin:0;font-family:var(--f-display);font-size:1.05rem;color:#0e1a20}
+.apoiadores .ap-cab a{color:#0e1a20;font-weight:800;font-size:.9rem}
+.apoiadores ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.apoiadores li{background:#fff;border-radius:6px;overflow:hidden;width:96px;height:96px;display:flex;flex:none}
+@media (max-width:560px){.apoiadores li{width:calc((100% - 24px)/4);height:auto;aspect-ratio:1/1}}
+.apoiadores li a{display:flex;width:100%}
+.apoiadores img{width:100%;height:100%;object-fit:contain;display:block}
+.apoiadores p{margin:10px 0 0;font-size:.8rem;color:#3a3200}
+.ap-pagina{margin:0;border-radius:14px;padding:12px}

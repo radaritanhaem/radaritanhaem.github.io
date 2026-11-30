@@ -113,3 +113,41 @@ content:
         options:
           format: html
           media: imagens
+
+  - name: patrocinadores
+    label: Apoiadores (patrocinadores)
+    type: collection
+    path: conteudo/patrocinadores
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    view:
+      fields: [nome, validade, ativo]
+      primary: nome
+      sort: [ordem, nome]
+    fields:
+      - name: nome
+        label: Nome da empresa
+        type: string
+        required: true
+      - name: logo
+        label: Logo (de preferência quadrada ou deitada, fundo branco ou escuro)
+        type: image
+        required: true
+        options:
+          media: imagens
+      - name: link
+        label: Link ao clicar (site, Instagram ou WhatsApp, ex. https://wa.me/5513999999999)
+        type: string
+      - name: ordem
+        label: Ordem na faixa (1 aparece primeiro)
+        type: number
+        default: 50
+      - name: validade
+        label: Aparece até (data de vencimento do patrocínio; vazio = sem vencimento)
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: ativo
+        label: Ativo (desmarque para tirar do site)
+        type: boolean
+        default: true
