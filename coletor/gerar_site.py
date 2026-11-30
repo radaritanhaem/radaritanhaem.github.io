@@ -205,17 +205,11 @@ def pagina_apoie():
 <li><b>No site:</b> na faixa de apoiadores, no rodapé de <b>todas as páginas</b> (notícias, Câmara, Prefeitura, Previdência), com link para o seu WhatsApp, Instagram ou site.</li>
 <li><b>Nas redes sociais:</b> no rodapé das artes e vídeos publicados no Instagram, Facebook, YouTube e TikTok.</li>
 </ul>
-<h2>Nossas regras (para manter a credibilidade)</h2>
-<ul>
-<li>Não aceitamos apoio de <b>partidos políticos, candidatos ou órgãos públicos</b>.</li>
-<li>O apoio <b>não muda nenhum dado</b> nem nenhuma notícia. Os números vêm dos portais oficiais e são conferidos por robô.</li>
-<li>Antes de aceitar, conferimos se a empresa recebe pagamentos da Prefeitura ou da Câmara e informamos isso com transparência.</li>
-</ul>
 <h2>Fale com a gente</h2>
 <p>E-mail: <a href="mailto:movimentotransparenciaitanhaem@gmail.com">movimentotransparenciaitanhaem@gmail.com</a><br>Redes: {redes}</p>
 </section>
 {f'<section class="graf"><h2>Quem já apoia</h2><div class="apoiadores ap-pagina"><ul>{logos}</ul></div></section>' if logos else ''}"""
-    return pagina(f"Apoie o projeto | {NOME}", corpo, "/apoie", f"Como apoiar o {NOME}: sua marca no site e nas redes, com regras claras de independência.")
+    return pagina(f"Apoie o projeto | {NOME}", corpo, "/apoie", f"Como apoiar o {NOME}: sua marca no site e nas redes sociais.")
 
 # ---------- pedaços de página ----------
 def cabecalho(ativo=""):
