@@ -1,4 +1,4 @@
-meses disponíveis: ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO']
+meses disponíveis: ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO']
   JANEIRO 76 pessoas
   FEVEREIRO 80 pessoas
   MARÇO 81 pessoas
@@ -9,4 +9,5 @@ meses disponíveis: ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO',
   AGOSTO 78 pessoas
   SETEMBRO 76 pessoas
   OUTUBRO 75 pessoas
-ok 2026 ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO']
+  NOVEMBRO 74 pessoas
+ok 2026 ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO']
