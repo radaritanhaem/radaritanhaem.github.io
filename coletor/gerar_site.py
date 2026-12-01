@@ -214,7 +214,7 @@ def pagina_apoie():
 # ---------- pedaços de página ----------
 def cabecalho(ativo=""):
     links = [("/", "Início"), ("/noticias", "Notícias"), ("/camara/", "Câmara"), ("/prefeitura/", "Prefeitura"),
-             ("/itaprev/", "Previdência"), ("/documentos", "Documentos"), ("/podcasts", "Podcasts"), ("/guia-comercial", "Guia")]
+             ("/itaprev/", "Previdência"), ("/emendas/", "Emendas"), ("/documentos", "Documentos"), ("/podcasts", "Podcasts"), ("/guia-comercial", "Guia")]
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == ativo else ""}>{t}</a>' for h, t in links)
     return f"""<header class="topo-site"><div class="wrap topo-in">
   <a class="logo" href="/" aria-label="{NOME}, página inicial"><img src="/marca/transparencia-itanhaem.png" alt="{NOME}" width="500" height="140"></a>
@@ -475,6 +475,115 @@ def pagina_entidades():
 </section>"""
     return pagina(f"Associações que receberam da Prefeitura | {NOME}", corpo, "/prefeitura/entidades/",
                   f"Associações e entidades sem fins lucrativos que receberam pagamentos da Prefeitura de Itanhaém em {ano}.", ativo="/prefeitura/")
+
+# ---------- Emendas parlamentares ----------
+SIGLAS_AUTOR = {"COM. DA SAUDE": "Comissão de Saúde (Câmara dos Deputados)",
+                "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Câmara dos Deputados)",
+                "COM. ASSUNTOS SOCIAIS": "Comissão de Assuntos Sociais (Senado)"}
+
+def _autor(a):
+    if a in SIGLAS_AUTOR:
+        return SIGLAS_AUTOR[a]
+    return nome_bonito(a) if a.isupper() else a
+
+def _tipo_emenda(t):
+    t = t.lower()
+    if "comiss" in t: return "Emenda de comissão"
+    if "bancada" in t: return "Emenda de bancada"
+    if "especia" in t: return "Emenda individual (transferência especial, “emenda Pix”)"
+    if "individual" in t: return "Emenda individual"
+    return t.capitalize()
+
+def _favorecido(f):
+    n = f.upper()
+    if "FUNDO MUNICIPAL DE SAUDE" in n: return "Fundo Municipal de Saúde (Prefeitura)"
+    if "ASSISTENCIA SOCIAL" in n: return "Fundo Municipal de Assistência Social (Prefeitura)"
+    if n.startswith("MUNICIPIO DE ITANHAEM"): return "Prefeitura de Itanhaém"
+    return nome_bonito(f)
+
+def _ler_emendas():
+    p = os.path.join(RAIZ, "dados", "emendas.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+def bloco_emendas_home():
+    d = _ler_emendas()
+    if not d:
+        return ""
+    fed = sum(i["valor"] for i in d["federal"]["itens"])
+    return f"""<a class="bloco-fiscal prefeitura" href="/emendas/">
+<span class="eyebrow">Emendas parlamentares</span><h2>Quanto os deputados mandaram para Itanhaém</h2>
+<p>{mi(fed)} em emendas federais pagas em {d['exercicio']}, com o nome de cada deputado e senador, e as emendas estaduais indicadas para a cidade.</p>
+<span class="ir">Ver as emendas →</span></a>"""
+
+def pagina_emendas():
+    d = _ler_emendas()
+    if not d:
+        return None
+    ano, F = d["exercicio"], d["federal"]
+    fed = sum(i["valor"] for i in F["itens"])
+    autores = collections.defaultdict(lambda: {"v": 0, "areas": collections.Counter(), "tipos": set(), "fav": collections.Counter()})
+    for i in F["itens"]:
+        a = autores[i["autor"]]; a["v"] += i["valor"]; a["areas"][i["area"] or "Não informada"] += i["valor"]
+        a["tipos"].add(_tipo_emenda(i["tipo"])); a["fav"][_favorecido(i["favorecido"])] += i["valor"]
+    ordem = sorted(autores.items(), key=lambda kv: (-kv[1]["v"], kv[0]))
+    mx = max([a["v"] for _k, a in ordem] or [1])
+    rank = "".join(f"""<li><span class="linha-r"><span class="nm">{e(_autor(k))}<br><small class="muted">{e(', '.join(sorted(a['tipos'])))} · {e(', '.join(n for n, _v in a['areas'].most_common()))} · para {e(', '.join(n for n, _v in a['fav'].most_common()))}</small></span><span class="v">{mi(a['v'])}</span></span>
+<div class="barra" data-tip="{e(_autor(k))}: {reais(a['v'])}"><i style="width:{100*a['v']/mx:.1f}%"></i></div></li>""" for k, a in ordem)
+    areas = collections.Counter()
+    for i in F["itens"]:
+        areas[i["area"] or "Não informada"] += i["valor"]
+    mxa = max(areas.values() or [1])
+    rank_area = "".join(f"""<li><span class="linha-r"><span class="nm">{e(n)}</span><span class="v">{mi(v)}</span></span><div class="barra"><i style="width:{100*v/mxa:.1f}%"></i></div></li>""" for n, v in areas.most_common())
+    hist = {a: v for a, v in F["por_ano"].items() if int(a) >= 2015}
+    mxh = max(hist.values() or [1])
+    barras_hist = "".join(f"""<div class="col" data-tip="{a}: {reais(v)}" tabindex="0"><span class="v">{mi(v).replace('R$ ','')}</span><i style="height:{max(2,100*v/mxh):.1f}%"></i><span class="m">{a[2:]}</span></div>""" for a, v in sorted(hist.items()))
+    # estaduais
+    E = d.get("estadual_indicadas") or {}
+    est = E.get("itens") or []
+    est_tot = sum(i["valor"] for i in est)
+    est_aut = collections.defaultdict(list)
+    for i in est:
+        est_aut[i["autor"]].append(i)
+    est_ord = sorted(est_aut.items(), key=lambda kv: (-sum(i["valor"] for i in kv[1]), kv[0]))
+    lista_est = "".join(f"""<li><span class="linha-r"><span class="nm">{e(nome_bonito(k))}<br><small class="muted">{e('; '.join((re.sub(r'\b(Ubs|Usf|Upa|Sus|Caps)\b', lambda m: m.group(1).upper(), nome_bonito(i['objeto'])) if i['objeto'] else 'Transferência especial, direto para a Prefeitura') + ' (' + i['beneficiario'] + ', ' + mi(i['valor']) + ')' for i in v))}</small></span><span class="v">{mi(sum(i['valor'] for i in v))}</span></span></li>""" for k, v in est_ord)
+    # recebido (TCE)
+    R = d["recebido"]
+    rec = collections.Counter(); rec_area = collections.Counter()
+    for esf, _ap, area, v in R["por"]:
+        rec[esf] += v; rec_area[(esf, area)] += v
+    m_ult = MESES[max(R["meses_publicados"]) - 1]
+    tab_rec = "".join(f"<tr><td>{e(esf)}</td><td>{e(area)}</td><td class=\"r\">{reais(v)}</td></tr>" for (esf, area), v in sorted(rec_area.items(), key=lambda kv: (kv[0][0] != 'União', -kv[1])))
+    corpo = f"""<section class="cab-lista"><span class="eyebrow" style="color:var(--accent)">Emendas parlamentares</span>
+<h1>Quanto os deputados mandaram para Itanhaém</h1>
+<p><b>Emenda parlamentar</b> é uma parte do orçamento do governo federal ou do Estado que cada deputado ou senador escolhe para onde vai. Aqui você vê quanto chegou a Itanhaém em {ano}, de quem e para quê. Só dados oficiais, atualizados em {data_br(d['coletado_em'])}.</p></section>
+<div class="tiles-p">
+<div><b>{mi(fed)}</b><span>em emendas federais pagas a Itanhaém em {ano} (governo federal)</span></div>
+<div><b>{mi(est_tot)}</b><span>em emendas estaduais indicadas para Itanhaém no orçamento de {ano} (Assembleia)</span></div>
+<div><b>{mi(sum(rec.values()))}</b><span>registrados pela Prefeitura como emendas recebidas até {m_ult} (federal {mi(rec.get('União', 0))}, estadual {mi(rec.get('Estado', 0))})</span></div>
+</div>
+<section class="graf"><h2>Emendas federais: quem mandou em {ano}</h2>
+<p class="muted" style="margin:0 0 10px">Deputados federais, senadores e comissões do Congresso. Valor efetivamente pago, segundo o governo federal.</p>
+<ol class="ranking">{rank}</ol>
+<p class="small muted">Fonte: <a href="{e(F['fonte'])}" target="_blank" rel="noopener">Portal da Transparência do governo federal (CGU)</a>.</p></section>
+<section class="graf duas-col"><div><h2>Para qual área</h2><ol class="ranking">{rank_area}</ol></div>
+<div><h2>Emendas federais por ano</h2><div class="colunas" role="img" aria-label="Emendas federais pagas a Itanhaém por ano">{barras_hist}</div>
+<p class="small muted">Valor pago a Itanhaém (Prefeitura, fundos e entidades da cidade) em cada ano.</p></div></section>
+{f'''<section class="graf"><h2>Emendas estaduais indicadas para {ano}</h2>
+<p class="muted" style="margin:0 0 10px">Deputados estaduais que indicaram dinheiro do orçamento do Estado para Itanhaém em {ano}. <b>Indicar não quer dizer que já foi pago</b>: o pagamento depende do governo do Estado.</p>
+<ol class="ranking">{lista_est}</ol>
+<p class="small muted">Fonte: <a href="{e(E['fonte'])}" target="_blank" rel="noopener">lista oficial de emendas impositivas da Assembleia Legislativa (ALESP) ↗</a>.</p></section>''' if est else ''}
+<section class="graf"><h2>O que a Prefeitura registrou como recebido</h2>
+<p class="muted" style="margin:0 0 10px">Dinheiro de emendas que entrou nas contas da Prefeitura de janeiro a {m_ult} de {ano}, segundo as contas que ela envia ao Tribunal de Contas. Aqui não aparece o nome do parlamentar.</p>
+<table class="t-comp"><thead><tr><th>Origem</th><th>Área</th><th class="r">Valor</th></tr></thead><tbody>{tab_rec}</tbody></table>
+<p class="small muted">Fonte: <a href="{e(R['fonte'])}" target="_blank" rel="noopener">Tribunal de Contas do Estado (TCE-SP)</a>, receitas com código de emenda parlamentar.</p></section>
+<section class="prose-p"><h2>Como ler</h2>
+<p><b>Por que os números são diferentes?</b> O governo federal mostra a data em que pagou. A Prefeitura registra a entrada quando o dinheiro chega na conta do município, muitas vezes um a quatro meses depois, e também registra parcelas de emendas e convênios de anos anteriores. Por isso mostramos as duas fontes, cada uma com o seu link.</p>
+<p><b>Emenda individual</b> é escolhida por um deputado ou senador. <b>Emenda de comissão</b> é escolhida por uma comissão do Congresso. <b>Transferência especial</b> (“emenda Pix”) cai direto na conta da Prefeitura, sem projeto definido antes.</p>
+<p>Mostramos quanto cada parlamentar mandou, sem dizer quem é melhor ou pior. Uma emenda pode ter sido pedida por vereadores, pela Prefeitura ou por entidades; essa informação não aparece nas fontes oficiais.</p>
+<p>Encontrou um erro? Avise pela <a href="https://github.com/radaritanhaem/radaritanhaem.github.io/issues" target="_blank" rel="noopener">aba Issues</a>.</p>
+</section>"""
+    return pagina(f"Emendas parlamentares | {NOME}", corpo, "/emendas/",
+                  f"Quanto os deputados e senadores mandaram em emendas para Itanhaém em {ano}, de quem e para quê.", ativo="/emendas/")
 
 # ---------- A Prefeitura na Justiça ----------
 TIPOS_JUSTICA = [  # (trecho da natureza, nome simples, explicação)
@@ -902,7 +1011,7 @@ def home(itens):
     outros = [m for m in itens if m["pasta"] in ("edicoes", "podcasts", "videos")][:4]
     corpo = f"""<h1 class="sr">{NOME}: notícias e fiscalização de Itanhaém</h1>
 <section class="manchetes">{cartao(destaque, grande=True)}<div class="lateral">{''.join(cartao(m) for m in lateral)}</div></section>
-<section class="fiscal">{camara}{prefeitura}{bloco_itaprev_home()}</section>
+<section class="fiscal">{camara}{prefeitura}{bloco_itaprev_home()}{bloco_emendas_home()}</section>
 <section><div class="cab-secao"><h2>Últimas notícias</h2><a href="/noticias">Ver todas →</a></div>
 <div class="chips">{chips}</div>
 <div class="grade">{''.join(cartao(m) for m in resto)}</div></section>
@@ -954,6 +1063,9 @@ def main():
     alertas_na_camara()
     apoiadores_na_camara()
     gravar("apoie/index.html", pagina_apoie()); caminhos.append("/apoie")
+    em = pagina_emendas()
+    if em:
+        gravar("emendas/index.html", em); caminhos.append("/emendas/")
     jus = pagina_justica()
     if jus:
         gravar("prefeitura/justica/index.html", jus); caminhos.append("/prefeitura/justica/")

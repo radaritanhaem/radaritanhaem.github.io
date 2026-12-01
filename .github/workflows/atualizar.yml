@@ -76,6 +76,9 @@ jobs:
       - name: Prefeitura na Justiça - precatórios na fila (Tesouro Nacional, RGF)
         continue-on-error: true
         run: python coletor/justica.py /tmp/prec.json && mv /tmp/prec.json dados/prefeitura_precatorios.json
+      - name: Emendas parlamentares (CGU, ALESP e TCE-SP)
+        continue-on-error: true
+        run: python coletor/emendas.py /tmp/emendas.json && mv /tmp/emendas.json dados/emendas.json
       - name: Alertas do Tribunal de Contas (TCE-SP) para Prefeitura, Câmara e ITAPREV
         # comunicados oficiais de alerta (LRF art. 59) + painel Visor; se o TCE estiver fora do ar, fica a última versão
         continue-on-error: true

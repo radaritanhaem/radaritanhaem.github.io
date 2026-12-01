@@ -1,0 +1,351 @@
+{
+ "exercicio": 2026,
+ "coletado_em": "2026-12-01",
+ "federal": {
+  "por_ano": {
+   "2015": 97335000,
+   "2016": 197572300,
+   "2017": 133880594,
+   "2018": 214109856,
+   "2019": 230951112,
+   "2020": 142241988,
+   "2021": 157532725,
+   "2022": 67754965,
+   "2023": 193411120,
+   "2024": 121826979,
+   "2025": 1053519100,
+   "2026": 804528801
+  },
+  "itens": [
+   {
+    "codigo": "202650410001",
+    "autor": "COM. DA SAUDE",
+    "tipo": "Emenda de Comissão",
+    "mes": "2026-06",
+    "valor": 224796000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202643460001",
+    "autor": "DELEGADO DA CUNHA",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-05",
+    "valor": 200000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202630370001",
+    "autor": "ALEX MANENTE",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-05",
+    "valor": 100000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202650490001",
+    "autor": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
+    "tipo": "Emenda de Comissão",
+    "mes": "2026-06",
+    "valor": 60000000,
+    "area": "Assistência social",
+    "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202444440007",
+    "autor": "PAULO ALEXANDRE BARBOSA",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-01",
+    "valor": 46480401,
+    "area": "Educação",
+    "favorecido": "MUNICIPIO DE ITANHAEM",
+    "natureza": "Município"
+   },
+   {
+    "codigo": "202640940007",
+    "autor": "MARA GABRILLI",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-06",
+    "valor": 30000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202644150005",
+    "autor": "MARANGONI",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-04",
+    "valor": 30000000,
+    "area": "Assistência social",
+    "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202642650007",
+    "autor": "ASTRONAUTA MARCOS PONTES",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-04",
+    "valor": 20000000,
+    "area": "Assistência social",
+    "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202660060001",
+    "autor": "COM. ASSUNTOS SOCIAIS",
+    "tipo": "Emenda de Comissão",
+    "mes": "2026-05",
+    "valor": 20000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202637460005",
+    "autor": "RENATA ABREU",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-04",
+    "valor": 20000000,
+    "area": "Assistência social",
+    "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202641190006",
+    "autor": "MARIA ROSAS",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-07",
+    "valor": 19600000,
+    "area": "Desporto e lazer",
+    "favorecido": "JACNAY DE ATHAIDE ATLETICO CLUBE",
+    "natureza": "Associação Privada"
+   },
+   {
+    "codigo": "202444440001",
+    "autor": "PAULO ALEXANDRE BARBOSA",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-04",
+    "valor": 13652400,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202644150005",
+    "autor": "MARANGONI",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-05",
+    "valor": 10000000,
+    "area": "Assistência social",
+    "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202641190002",
+    "autor": "MARIA ROSAS",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-05",
+    "valor": 10000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   }
+  ],
+  "fonte": "https://portaldatransparencia.gov.br/emendas"
+ },
+ "recebido": {
+  "meses_publicados": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "mes": [
+   [
+    "2026-02",
+    "União",
+    46480401
+   ],
+   [
+    "2026-05",
+    "Estado",
+    96185050
+   ],
+   [
+    "2026-05",
+    "União",
+    112040500
+   ],
+   [
+    "2026-06",
+    "Estado",
+    55000000
+   ],
+   [
+    "2026-06",
+    "União",
+    360000000
+   ],
+   [
+    "2026-07",
+    "União",
+    130000000
+   ],
+   [
+    "2026-08",
+    "União",
+    130000000
+   ],
+   [
+    "2026-09",
+    "União",
+    80000000
+   ],
+   [
+    "2026-10",
+    "União",
+    174796000
+   ]
+  ],
+  "por": [
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS - Convênios/Entidades/Fundo",
+    "Saúde",
+    503652400
+   ],
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES DE COMISSÃO - Convênios/Entidades/Fundo",
+    "Saúde",
+    244796000
+   ],
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS - Convênios/Entidades/Fundo",
+    "Assistência social",
+    100000000
+   ],
+   [
+    "Estado",
+    "TRANSFERÊNCIAS DO ESTADO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS - TRANSFERÊNCIA ESPECIAL",
+    "Outras áreas",
+    80000000
+   ],
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS - Convênios/Entidades/Fundo",
+    "Outras áreas",
+    78388100
+   ],
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES DE COMISSÃO - Convênios/Entidades/Fundo",
+    "Assistência social",
+    60000000
+   ],
+   [
+    "União",
+    "TRANSFERÊNCIAS DA UNIÃO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS - Convênios/Entidades/Fundo",
+    "Educação",
+    46480401
+   ],
+   [
+    "Estado",
+    "TRANSFERÊNCIAS DO ESTADO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS",
+    "Saúde",
+    45000000
+   ],
+   [
+    "Estado",
+    "TRANSFERÊNCIAS DO ESTADO DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS",
+    "Outras áreas",
+    26185050
+   ]
+  ],
+  "fonte": "https://transparencia.tce.sp.gov.br"
+ },
+ "estadual_indicadas": {
+  "ano": 2026,
+  "itens": [
+   {
+    "codigo": "202.628.478.053",
+    "autor": "Reis",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 60000000,
+    "objeto": ""
+   },
+   {
+    "codigo": "202.607.082.217",
+    "autor": "Monica Seixas Do Movimento Pretas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 50000000,
+    "objeto": "Reforma Ubs Savoy"
+   },
+   {
+    "codigo": "202.607.082.218",
+    "autor": "Monica Seixas Do Movimento Pretas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 50000000,
+    "objeto": "Reforma Da Usf Vila Loty"
+   },
+   {
+    "codigo": "202.625.677.581",
+    "autor": "Capitão Telhada",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 30000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.605.282.910",
+    "autor": "Jorge Caruso",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 20000000,
+    "objeto": ""
+   },
+   {
+    "codigo": "202.628.777.249",
+    "autor": "Solange Freitas",
+    "beneficiario": "APAE de Itanhaém",
+    "valor": 15000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.628.777.284",
+    "autor": "Solange Freitas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 15000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.601.683.051",
+    "autor": "Caio França",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 10000000,
+    "objeto": "Aquisição De Equipamentos"
+   },
+   {
+    "codigo": "202.604.682.174",
+    "autor": "Gil Diniz",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 10000000,
+    "objeto": "Construção De Monumento No Município De Itanhaém"
+   }
+  ],
+  "a_conferir": [],
+  "fonte": "https://www.al.sp.gov.br/arquivos/leis/orcamento/emendas-impositivas/2026.pdf"
+ }
+}
