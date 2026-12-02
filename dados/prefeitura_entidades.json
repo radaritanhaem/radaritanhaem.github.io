@@ -1,6 +1,6 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-01",
+ "coletado_em": "2026-12-02",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
  "total": 2572008643,
@@ -255,8 +255,8 @@
     "2026-05": 7818954,
     "2026-04": 7818954,
     "2026-03": 7818954,
-    "2026-11": 7818954,
-    "2026-02": 7818954
+    "2026-02": 7818954,
+    "2026-11": 7818954
    },
    "mod": [
     [
