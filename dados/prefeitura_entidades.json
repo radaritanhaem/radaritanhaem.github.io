@@ -1,9 +1,9 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-03",
+ "coletado_em": "2026-12-04",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
- "total": 2573229354,
+ "total": 2577175365,
  "cnpjs_conferidos": 567,
  "entidades": [
   {
@@ -294,8 +294,8 @@
     "2026-04": 6608334,
     "2026-03": 6608334,
     "2026-02": 6608334,
-    "2026-09": 6608334,
-    "2026-01": 6608334
+    "2026-01": 6608334,
+    "2026-09": 6608334
    },
    "mod": [
     [
@@ -416,6 +416,47 @@
    "obj": []
   },
   {
+   "cnpj": "06.877.819/0002-07",
+   "nome": "INSTITUTO GREMAR - PESQUISA, EDUCACAO E GESTAO DE FAUNA",
+   "nome_receita": "INSTITUTO GREMAR - PESQUISA, EDUCACAO E GESTAO DE FAUNA",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 33079356,
+   "n": 19,
+   "un": [
+    [
+     "SECRETARIA DE DEFESA DO MEIO AMBIENTE E BEM-ESTAR ANIMAL",
+     33079356
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
+     33079356
+    ]
+   ],
+   "mes": {
+    "2026-12": 3946011,
+    "2026-11": 4446831,
+    "2026-10": 3536271,
+    "2026-09": 4013282,
+    "2026-08": 3926482,
+    "2026-07": 4013282,
+    "2026-06": 3926482,
+    "2026-05": 4013282,
+    "2026-04": 390211,
+    "2026-03": 477011,
+    "2026-02": 390211
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     33079356
+    ]
+   ],
+   "obj": []
+  },
+  {
    "cnpj": "44.134.865/0001-16",
    "nome": "ASSOCIAÇÃO SOCIEDADE EM AÇÃO",
    "nome_receita": "ASSOCIACAO SOCIEDADE EM ACAO",
@@ -442,46 +483,6 @@
     [
      "Outros/Não Aplicável",
      30000000
-    ]
-   ],
-   "obj": []
-  },
-  {
-   "cnpj": "06.877.819/0002-07",
-   "nome": "INSTITUTO GREMAR - PESQUISA, EDUCACAO E GESTAO DE FAUNA",
-   "nome_receita": "INSTITUTO GREMAR - PESQUISA, EDUCACAO E GESTAO DE FAUNA",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 29133345,
-   "n": 17,
-   "un": [
-    [
-     "SECRETARIA DE DEFESA DO MEIO AMBIENTE E BEM-ESTAR ANIMAL",
-     29133345
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     29133345
-    ]
-   ],
-   "mes": {
-    "2026-11": 4446831,
-    "2026-10": 3536271,
-    "2026-09": 4013282,
-    "2026-08": 3926482,
-    "2026-07": 4013282,
-    "2026-06": 3926482,
-    "2026-05": 4013282,
-    "2026-04": 390211,
-    "2026-03": 477011,
-    "2026-02": 390211
-   },
-   "mod": [
-    [
-     "Outros/Não Aplicável",
-     29133345
     ]
    ],
    "obj": []
