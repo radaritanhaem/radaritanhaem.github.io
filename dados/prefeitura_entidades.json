@@ -1,9 +1,9 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-07",
+ "coletado_em": "2026-12-08",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
- "total": 2623378508,
+ "total": 2631197462,
  "cnpjs_conferidos": 567,
  "entidades": [
   {
@@ -188,6 +188,47 @@
    "obj": []
   },
   {
+   "cnpj": "51.074.607/0001-57",
+   "nome": "LAR ESPÍRITA DA CRIANÇA JOSÉ DE ANCHIETA",
+   "nome_receita": "LAR ESPIRITA DA CRIANCA JOSE DE ANCHIETA",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 86008494,
+   "n": 11,
+   "un": [
+    [
+     "SECRETARIA DE EDUCAÇÃO",
+     86008494
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
+     86008494
+    ]
+   ],
+   "mes": {
+    "2026-10": 7818954,
+    "2026-09": 7818954,
+    "2026-08": 7818954,
+    "2026-07": 7818954,
+    "2026-06": 7818954,
+    "2026-05": 7818954,
+    "2026-04": 7818954,
+    "2026-03": 7818954,
+    "2026-12": 7818954,
+    "2026-11": 7818954,
+    "2026-02": 7818954
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     86008494
+    ]
+   ],
+   "obj": []
+  },
+  {
    "cnpj": "45.087.327/0001-80",
    "nome": "PROMOÇÃO HUMANA DE ITANHAÉM",
    "nome_receita": "PROMOCAO HUMANA DE ITANHAEM",
@@ -223,46 +264,6 @@
     [
      "Outros/Não Aplicável",
      80558920
-    ]
-   ],
-   "obj": []
-  },
-  {
-   "cnpj": "51.074.607/0001-57",
-   "nome": "LAR ESPÍRITA DA CRIANÇA JOSÉ DE ANCHIETA",
-   "nome_receita": "LAR ESPIRITA DA CRIANCA JOSE DE ANCHIETA",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 78189540,
-   "n": 10,
-   "un": [
-    [
-     "SECRETARIA DE EDUCAÇÃO",
-     78189540
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     78189540
-    ]
-   ],
-   "mes": {
-    "2026-10": 7818954,
-    "2026-09": 7818954,
-    "2026-08": 7818954,
-    "2026-07": 7818954,
-    "2026-06": 7818954,
-    "2026-05": 7818954,
-    "2026-04": 7818954,
-    "2026-03": 7818954,
-    "2026-02": 7818954,
-    "2026-11": 7818954
-   },
-   "mod": [
-    [
-     "Outros/Não Aplicável",
-     78189540
     ]
    ],
    "obj": []
