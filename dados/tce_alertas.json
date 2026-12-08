@@ -69,5 +69,13 @@
    ]
   }
  ],
- "a_conferir": []
+ "a_conferir": [],
+ "visor_prefeitura": {
+  "LRF": 10,
+  "ENSINO": 14,
+  "SAÚDE": 2,
+  "CUMPRIMENTO DAS INSTRUÇÕES DO TCE": 10,
+  "PLANEJAMENTO ORÇAMENTÁRIO": 0
+ },
+ "visor_coletado_em": "2026-12-08"
 }

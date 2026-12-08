@@ -18,6 +18,7 @@ VISOR = "https://painel.tce.sp.gov.br/pentaho"
 VISOR_PAGINA = "https://www.tce.sp.gov.br/visor"
 IBGE = 3522109
 UA = "Mozilla/5.0 (robo do Transparencia Itanhaem; consulta lenta)"
+ANTERIOR = "dados/tce_alertas.json"  # versão publicada, usada se o Visor não responder
 ASSUNTOS = ["LRF", "ENSINO", "SAÚDE", "CUMPRIMENTO DAS INSTRUÇÕES DO TCE", "PLANEJAMENTO ORÇAMENTÁRIO"]
 
 INCISOS = {  # LRF, art. 59, § 1º (em linguagem simples)
@@ -149,8 +150,18 @@ def coletar(ano):
         raise RuntimeError("nenhum comunicado de alertas encontrado no site do TCE (o site mudou?)")
     try:
         res["visor_prefeitura"] = visor(ano)
+        res["visor_coletado_em"] = res["coletado_em"]
     except Exception as e:
-        print("  Visor indisponível:", e, file=sys.stderr)
+        # o Visor às vezes não responde aos servidores do GitHub: fica a última contagem boa, com a data dela
+        print("  Visor indisponível:", repr(e)[:300], file=sys.stderr)
+        try:
+            ant = json.load(open(ANTERIOR, encoding="utf-8"))
+            if ant.get("exercicio") == ano and ant.get("visor_prefeitura"):
+                res["visor_prefeitura"] = ant["visor_prefeitura"]
+                res["visor_coletado_em"] = ant.get("visor_coletado_em") or ant.get("coletado_em")
+                print("  mantida a contagem do Visor de", res["visor_coletado_em"], file=sys.stderr)
+        except (OSError, ValueError):
+            pass
     for x in res["a_conferir"]:
         print("  A CONFERIR (não publicado):", x, file=sys.stderr)
     return res

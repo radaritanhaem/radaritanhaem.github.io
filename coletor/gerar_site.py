@@ -343,7 +343,7 @@ def bloco_alertas(orgao):
     tot = sum(v for _n, v in vis)
     bloco_vis = (f"""<p class="sub">No painel Visor do TCE-SP, {NOMES_ORGAO[orgao]} soma <b>{tot} alertas em {d['exercicio']}</b>:</p>
 <ul class="visor">{''.join(f'<li><span>{e(n)}</span><b>{v}</b></li>' for n, v in vis)}</ul>
-<p class="quando">O Visor mostra a quantidade; o detalhe de cada alerta fica com o órgão. <a href="{e(d['fonte_visor'])}" target="_blank" rel="noopener">Ver no Visor ↗</a></p>""" if vis else "")
+<p class="quando">O Visor mostra a quantidade; o detalhe de cada alerta fica com o órgão. Contagem de {data_br(d.get('visor_coletado_em') or d['coletado_em'])}. <a href="{e(d['fonte_visor'])}" target="_blank" rel="noopener">Ver no Visor ↗</a></p>""" if vis else "")
     bloco_com = (f"""<p class="sub">Alertas publicados pelo TCE-SP no Diário Oficial em {d['exercicio']}:</p><ul class="lista">{''.join(itens)}</ul>""" if itens else "")
     return f"""<section class="alerta-tce" role="note" aria-label="Alertas do Tribunal de Contas do Estado">
 <h2><span aria-hidden="true">⚠</span> Alerta do Tribunal de Contas do Estado (TCE-SP)</h2>
