@@ -1,8 +1,52 @@
 {
- "coletado_em": "2026-12-08 09:19",
- "total_portal": 145,
+ "coletado_em": "2026-12-09 10:10",
+ "total_portal": 146,
  "ano_min": 2025,
  "licitacoes": [
+  {
+   "id": 217,
+   "data": "14/12/2026",
+   "titulo": "Contratação Direta - Dispensa de Licitação Eletrônica N.º 13/2026",
+   "objeto": "Contratação de empresa para o fornecimento parcelado, conforme demanda, de gêneros alimentícios (lanches de metro, mini salgados fritos e assados, bolos, sucos, pães de queijo e mini pães de frios) destinados ao atendimento das Sessões Ordinárias, Extraordinárias e Solenes da Câmara Municipal de Itanhaém, pelo período de 12 (doze) meses.",
+   "modalidade": "Contratação Direta - Dispensa de Licitação Eletrônica",
+   "julgamento": "Menor preço",
+   "etapa": "Aberta",
+   "abertura": "14/12/2026 08:00",
+   "processo": "1624/2026",
+   "pncp": "https://pncp.gov.br/app/editais/54353586000105/2026/18",
+   "pncp_ano": 2026,
+   "pncp_seq": 18,
+   "anexos": [
+    {
+     "nome": "TR (.pdf)",
+     "url": "/Licitacao?id=874&handler=Imagem"
+    },
+    {
+     "nome": "ETP (.pdf)",
+     "url": "/Licitacao?id=877&handler=Imagem"
+    },
+    {
+     "nome": "DFD (.pdf)",
+     "url": "/Licitacao?id=880&handler=Imagem"
+    },
+    {
+     "nome": "AUTORIZAÇÃO (.pdf)",
+     "url": "/Licitacao?id=883&handler=Imagem"
+    },
+    {
+     "nome": "AVISO DE CONTRATAÇÃO DIRETA (.pdf)",
+     "url": "/Licitacao?id=886&handler=Imagem"
+    }
+   ],
+   "pncp_dados": {
+    "estimado": 24620.75,
+    "homologado": null,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": []
+   }
+  },
   {
    "id": 214,
    "data": "10/12/2026",
