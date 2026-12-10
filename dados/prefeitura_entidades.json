@@ -1,10 +1,10 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-09",
+ "coletado_em": "2026-12-10",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
  "total": 2631197462,
- "cnpjs_conferidos": 567,
+ "cnpjs_conferidos": 568,
  "entidades": [
   {
    "cnpj": "06.087.219/0001-56",
@@ -296,8 +296,8 @@
     "2026-04": 6608334,
     "2026-03": 6608334,
     "2026-02": 6608334,
-    "2026-09": 6608334,
-    "2026-01": 6608334
+    "2026-01": 6608334,
+    "2026-09": 6608334
    },
    "mod": [
     [
