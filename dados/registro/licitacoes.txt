@@ -1,0 +1,40 @@
+146 licitacoes no portal
+  14/12/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 13 | None
+  10/12/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 12 | None
+  12/11/2026 Pregão Eletrônico N.º 4/2026 | 318300.0
+  26/10/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 11 | 32320.0
+  30/10/2026 Pregão Eletrônico N.º 3/2026 | 73339.8
+  14/10/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 10 | 400.0
+  15/09/2026 Contratação Direta - Dispensa de Licitação N.º 09/2026 | 31760.97
+  08/09/2026 Contratação Direta - Dispensa de Licitação N.º 7/2026 | 14000.0
+  11/09/2026 Pregão Eletrônico N.º 2/2026 | 498000.0
+  10/09/2026 Pregão Eletrônico N.º 1/2026 | 239533.21
+  03/07/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 7/ | 22639.05
+  30/06/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 6/ | 15099.4
+  29/06/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 8/ | None
+  26/06/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 5/ | None
+  25/06/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 4/ | None
+  22/05/2026 Contratação Direta - Dispensa de Licitação Eletrônica N.º 1/ | None
+  18/05/2026 Contratação Direta - Dispensa de Licitação N.º 3/2026 | None
+  12/12/2025 Pregão Eletrônico N.º 90006/2025 | None
+  10/12/2025 Pregão Eletrônico N.º 90005/2025 | None
+  11/12/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 11 | None
+  10/12/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 10 | None
+  04/12/2025 Pregão Eletrônico N.º 90004/2025 | None
+  25/11/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 9/ | None
+  03/12/2025 Pregão Eletrônico N.º 90003/2025 | None
+  17/11/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 8/ | None
+  07/11/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 7/ | None
+  30/10/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 6/ | None
+  24/10/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 5/ | None
+  09/10/2025 Contratação Direta - Dispensa de Licitação Eletrônica N.º 4/ | None
+  23/10/2025 Pregão Eletrônico N.º 90002/2025 | None
+  29/08/2025 Chamamento Público N.º 1/2025 | None
+  15/07/2025 Contratação Direta - Dispensa de Licitação N.º 90005/2025 | None
+  14/07/2025 Contratação Direta - Dispensa de Licitação N.º 90004/2025 | None
+  02/04/2025 Pregão Eletrônico N.º 90001/2025 | None
+  18/02/2025 Contratação Direta - Dispensa de Licitação N.º 90003/2025 | None
+  03/02/2025 Inexigibilidade N.º 1/2025 | None
+  06/02/2025 Contratação Direta - Dispensa de Licitação N.º 90002/2025 | None
+  05/02/2025 Contratação Direta - Dispensa de Licitação N.º 90001/2025 | None
+ok 38

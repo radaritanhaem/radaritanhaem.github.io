@@ -1,0 +1,137 @@
+10 vereadores
+fotos: 10 de 10
+mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins': 'Vice-presidente da Câmara', 'Naldo Do Bodeguita': 'Presidente da Câmara', 'Professor Fernando': '1º Secretário da Câmara'}
+  Alexandre Da Regional 434 proposituras
+  Arlindo Martins 464 proposituras
+  Daniel Machado 557 proposituras
+  Naldo Do Bodeguita 368 proposituras
+  Professor Fernando 444 proposituras
+  Zequinha 408 proposituras
+  Leandro Mancha 420 proposituras
+  Lucas De Oliveira Pereira 170 proposituras
+  Lucas Abbasi 284 proposituras
+  William Thor 557 proposituras
+  Sessão Extraordinária Nº 1/2025 chamadas: 0 []
+  Sessão Ordinária Nº 1/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 2/2025 chamadas: 0 []
+  Sessão Ordinária Nº 2/2025 chamadas: 0 []
+  Sessão Ordinária Nº 3/2025 chamadas: 0 []
+  Sessão Ordinária Nº 4/2025 chamadas: 0 []
+  Sessão Ordinária Nº 5/2025 chamadas: 0 []
+  Sessão Ordinária Nº 6/2025 chamadas: 0 []
+  Sessão Ordinária Nº 7/2025 chamadas: 0 []
+  Sessão Ordinária Nº 8/2025 chamadas: 0 []
+  Sessão Ordinária Nº 9/2025 chamadas: 0 []
+  Sessão Ordinária Nº 10/2025 chamadas: 0 []
+  Sessão Ordinária Nº 11/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 3/2025 chamadas: 0 []
+  Sessão Ordinária Nº 12/2025 chamadas: 0 []
+  Sessão Ordinária Nº 13/2025 chamadas: 0 []
+  Sessão Ordinária Nº 14/2025 chamadas: 0 []
+  Sessão Ordinária Nº 15/2025 chamadas: 0 []
+  Sessão Ordinária Nº 16/2025 chamadas: 0 []
+  Sessão Ordinária Nº 17/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 4/2025 chamadas: 0 []
+  Sessão Ordinária Nº 18/2025 chamadas: 0 []
+  Sessão Ordinária Nº 19/2025 chamadas: 0 []
+  Sessão Ordinária Nº 20/2025 chamadas: 0 []
+  Sessão Ordinária Nº 21/2025 chamadas: 0 []
+  Sessão Ordinária Nº 22/2025 chamadas: 0 []
+  Sessão Ordinária Nº 23/2025 chamadas: 0 []
+  Sessão Ordinária Nº 24/2025 chamadas: 0 []
+  Sessão Ordinária Nº 25/2025 chamadas: 0 []
+  Sessão Ordinária Nº 26/2025 chamadas: 0 []
+  Sessão Ordinária Nº 27/2025 chamadas: 0 []
+  Sessão Ordinária Nº 28/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 5/2025 chamadas: 0 []
+  Sessão Ordinária Nº 29/2025 chamadas: 0 []
+  Sessão Ordinária Nº 30/2025 chamadas: 0 []
+  Sessão Ordinária Nº 31/2025 chamadas: 0 []
+  Sessão Ordinária Nº 32/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 6/2025 chamadas: 0 []
+  Sessão Ordinária Nº 33/2025 chamadas: 0 []
+  Sessão Ordinária Nº 34/2025 chamadas: 0 []
+  Sessão Ordinária Nº 35/2025 chamadas: 0 []
+  Sessão Ordinária Nº 36/2025 chamadas: 0 []
+  Sessão Ordinária Nº 37/2025 chamadas: 0 []
+  Sessão Extraordinária Nº 7/2025 chamadas: 0 []
+  Sessão Ordinária Nº 38/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 8/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 9/2026 chamadas: 0 []
+  Sessão Ordinária Nº 39/2026 chamadas: 3 [10, 10, 10]
+  Sessão Extraordinária Nº 10/2026 chamadas: 0 []
+  Sessão Ordinária Nº 40/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 41/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 42/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 43/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 44/2026 chamadas: 1 [10]
+  Sessão Extraordinária Nº 11/2026 chamadas: 0 []
+  Sessão Ordinária Nº 45/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 46/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 47/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 48/2026 chamadas: 0 []
+  Sessão Ordinária Nº 49/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 12/2026 chamadas: 0 []
+  Sessão Ordinária Nº 50/2026 chamadas: 0 []
+  Sessão Ordinária Nº 51/2026 chamadas: 0 []
+  Sessão Ordinária Nº 52/2026 chamadas: 0 []
+  Sessão Ordinária Nº 53/2026 chamadas: 0 []
+  Sessão Ordinária Nº 54/2026 chamadas: 0 []
+  Sessão Ordinária Nº 55/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 56/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 57/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 58/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 59/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 60/2026 chamadas: 2 [10, 10]
+  Sessão Extraordinária Nº 13/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 14/2026 chamadas: 0 []
+  Sessão Ordinária Nº 61/2026 chamadas: 3 [10, 10, 10]
+  Sessão Ordinária Nº 62/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 63/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 64/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 65/2026 chamadas: 0 []
+  Sessão Ordinária Nº 66/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 67/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 15/2026 chamadas: 0 []
+  Sessão Ordinária Nº 68/2026 chamadas: 3 [10, 10, 10]
+  Sessão Extraordinária Nº 16/2026 chamadas: 0 []
+  Sessão Ordinária Nº 69/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 70/2026 chamadas: 0 []
+  Sessão Ordinária Nº 71/2026 chamadas: 0 []
+  Sessão Ordinária Nº 72/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 73/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 74/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 75/2026 chamadas: 1 [10]
+  Sessão Ordinária Nº 76/2026 chamadas: 0 []
+  Sessão Ordinária Nº 77/2026 chamadas: 2 [10, 10]
+  Sessão Ordinária Nº 78/2026 chamadas: 1 [10]
+ok
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [7] | ata: [1675] | DIFERENTE
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [16] | ata: [4510] | DIFERENTE
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [] | ata: [] | OK
+None | relatorio: [] | ata: [] | OK
+54ª Sessão Ordinária de 01 de junho de 2026 | relatorio: [] | ata: [] | OK
+55ª Sessão Ordinária de 15 de junho de 2026 | relatorio: [] | ata: [] | OK
+56ª Sessão Ordinária de 22 de junho de 2026 | relatorio: [] | ata: [] | OK
+57ª Sessão Ordinária de 29 de junho de 2026 | relatorio: [] | ata: [] | OK
+58ª Sessão Ordinária de 06 de julho de 2026 | relatorio: [4508] | ata: [4508] | OK
+59ª Sessão Ordinária de 13 de julho de 2026 | relatorio: [2217] | ata: [2217] | OK
+60ª Sessão Ordinária de 20 de julho de 2026 | relatorio: [] | ata: [] | OK
+61ª Sessão Ordinária de 10 de agosto de 2026 | relatorio: [1451, 2217] | ata: [1451, 2217] | OK
+62ª Sessão Ordinária de 17 de agosto de 2026 | relatorio: [] | ata: [] | OK
+63ª Sessão Ordinária de 24 de agosto de 2026 | relatorio: [1675] | ata: [1675] | OK
+65ª Sessão Ordinária de 08 de setembro de 2026 | relatorio: [4508, 4908] | ata: [4508, 4908] | OK
+66ª Sessão Ordinária de 14 de setembro de 2026 | relatorio: [] | ata: [1675] | DIFERENTE
+68ª Sessão Ordinária de 28 de setembro de 2026 | relatorio: [4508] | ata: [4508] | OK
+69ª Sessão Ordinária de 05 de outubro de 2026 | relatorio: [] | ata: [] | OK
+72ª Sessão Ordinária de 26 de outubro de 2026 | relatorio: [] | ata: [] | OK
+73ª Sessão Ordinária de 09 de novembro de 2026 | relatorio: [4508, 4511] | ata: [4508, 4511] | OK
+74ª Sessão Ordinária de 16 de novembro de 2026 | relatorio: [4908] | ata: [4908] | OK
+75ª Sessão Ordinária de 23 de novembro de 2026 | relatorio: [] | ata: [3923] | DIFERENTE
+77ª Sessão Ordinária de 09 de dezembro de 2026 | relatorio: [2217, 4908] | ata: [2217, 4908] | OK
+bate em 24 de 28 sessoes

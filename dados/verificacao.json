@@ -341,5 +341,25 @@
    3923
   ],
   "bate": false
+ },
+ {
+  "sessao": "77ª Sessão Ordinária de 09 de dezembro de 2026",
+  "pagina": 637,
+  "ausentes_relatorio": [
+   2217,
+   4908
+  ],
+  "ata": "ATA da 77ª S.O 2.2",
+  "trechos_ata": [
+   "VEREADORES LUCAS GABRIEL SETUBAL ABBASI E LUCAS DE OLIVEIRA PEREIRA AUSENTES",
+   "VEREADOR AUSENTE",
+   "VEREADOR AUSENTE",
+   "VEREADORES LUCAS GABRIEL SETUBAL ABBASI E LUCAS DE OLIVEIRA PEREIRA AUSENTES"
+  ],
+  "ausentes_ata": [
+   2217,
+   4908
+  ],
+  "bate": true
  }
 ]
