@@ -38,11 +38,24 @@ jobs:
       - name: Guardar a versão publicada
         run: cp site/camara/dados-site.json /tmp/anterior.json
       - name: Vereadores, propostas e presença
+        # o site da Câmara às vezes sai do ar de madrugada: tenta 3 vezes; se não der, segue com os últimos dados bons da Câmara
+        continue-on-error: true
         run: |
-          python coletor/coletar.py dados $(seq 2025 $(date +%Y))
-          python coletor/verificar.py dados/dados.json dados/verificacao.json
+          mkdir -p dados/registro
+          for t in 1 2 3; do
+            git checkout -- dados/dados.json dados/verificacao.json 2>/dev/null || true
+            if (python coletor/coletar.py dados $(seq 2025 $(date +%Y)) && python coletor/verificar.py dados/dados.json dados/verificacao.json) > dados/registro/camara.txt 2>&1; then
+              tail -5 dados/registro/camara.txt; exit 0
+            fi
+            echo "tentativa $t falhou:"; tail -15 dados/registro/camara.txt; [ $t -lt 3 ] && sleep 300
+          done
+          git checkout -- dados/dados.json dados/verificacao.json 2>/dev/null || true
+          exit 1
       - name: Licitações (Câmara + PNCP)
-        run: python coletor/licitacoes.py dados/licitacoes.json 2025
+        continue-on-error: true
+        run: |
+          python coletor/licitacoes.py /tmp/licitacoes.json 2025 > dados/registro/licitacoes.txt 2>&1 && mv /tmp/licitacoes.json dados/licitacoes.json; s=$?
+          tail -20 dados/registro/licitacoes.txt; exit $s
       - name: Folha de pagamento (Portal da Transparência)
         # se o portal estiver fora do ar, segue com a última folha boa
         # o relatório de cada coleta fica em dados/registro/ para conferência
