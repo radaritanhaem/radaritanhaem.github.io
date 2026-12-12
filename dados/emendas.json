@@ -1,6 +1,6 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-10",
+ "coletado_em": "2026-12-12",
  "federal": {
   "por_ano": {
    "2015": 97335000,
@@ -278,5 +278,74 @@
   ],
   "fonte": "https://transparencia.tce.sp.gov.br"
  },
- "estadual_indicadas": null
+ "estadual_indicadas": {
+  "ano": 2026,
+  "itens": [
+   {
+    "codigo": "202.628.478.053",
+    "autor": "Reis",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 60000000,
+    "objeto": ""
+   },
+   {
+    "codigo": "202.607.082.217",
+    "autor": "Monica Seixas Do Movimento Pretas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 50000000,
+    "objeto": "Reforma Ubs Savoy"
+   },
+   {
+    "codigo": "202.607.082.218",
+    "autor": "Monica Seixas Do Movimento Pretas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 50000000,
+    "objeto": "Reforma Da Usf Vila Loty"
+   },
+   {
+    "codigo": "202.625.677.581",
+    "autor": "Capitão Telhada",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 30000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.605.282.910",
+    "autor": "Jorge Caruso",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 20000000,
+    "objeto": ""
+   },
+   {
+    "codigo": "202.628.777.249",
+    "autor": "Solange Freitas",
+    "beneficiario": "APAE de Itanhaém",
+    "valor": 15000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.628.777.284",
+    "autor": "Solange Freitas",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 15000000,
+    "objeto": "Custeio"
+   },
+   {
+    "codigo": "202.601.683.051",
+    "autor": "Caio França",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 10000000,
+    "objeto": "Aquisição De Equipamentos"
+   },
+   {
+    "codigo": "202.604.682.174",
+    "autor": "Gil Diniz",
+    "beneficiario": "Prefeitura de Itanhaém",
+    "valor": 10000000,
+    "objeto": "Construção De Monumento No Município De Itanhaém"
+   }
+  ],
+  "a_conferir": [],
+  "fonte": "https://www.al.sp.gov.br/arquivos/leis/orcamento/emendas-impositivas/2026.pdf"
+ }
 }

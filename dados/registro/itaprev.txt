@@ -37,6 +37,6 @@ Traceback (most recent call last):
 playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 90000ms exceeded.
 Call log:
   - waiting for locator("#vORGAO_MPAGE") to be visible
-    2 × waiting for "https://transparenciaonline.gcaspp.com/filtros-despesasorcamentarias" navigation to finish...
-      - navigated to "https://transparenciaonline.gcaspp.com/filtros-despesasorcamentarias"
+    - waiting for "https://transparenciaonline.gcaspp.com/filtros-despesasorcamentarias" navigation to finish...
+    - navigated to "https://transparenciaonline.gcaspp.com/filtros-despesasorcamentarias"
 
