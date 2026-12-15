@@ -1,6 +1,6 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-14",
+ "coletado_em": "2026-12-15",
  "federal": {
   "por_ano": {
    "2015": 97335000,
@@ -14,7 +14,7 @@
    "2023": 193411120,
    "2024": 121826979,
    "2025": 1053519100,
-   "2026": 804528801
+   "2026": 904528801
   },
   "itens": [
    {
@@ -58,6 +58,16 @@
     "natureza": "Fundo Público da Administração Direta Municipal"
    },
    {
+    "codigo": "202644150002",
+    "autor": "MARANGONI",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-12",
+    "valor": 60000000,
+    "area": "Saúde",
+    "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
+    "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
     "codigo": "202444440007",
     "autor": "PAULO ALEXANDRE BARBOSA",
     "tipo": "Emenda Individual - Transferências com Finalidade Definida",
@@ -86,6 +96,16 @@
     "area": "Assistência social",
     "favorecido": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - (FMAS) ITANHAEM",
     "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202637350005",
+    "autor": "NILTO TATTO",
+    "tipo": "Emenda Individual - Transferências com Finalidade Definida",
+    "mes": "2026-12",
+    "valor": 30000000,
+    "area": "Cultura",
+    "favorecido": "ASSOCIACAO CULTURAL E COMUNITARIA PEDRA QUE CANTA",
+    "natureza": "Associação Privada"
    },
    {
     "codigo": "202642650007",
@@ -136,6 +156,16 @@
     "area": "Saúde",
     "favorecido": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE ITANHAEM",
     "natureza": "Fundo Público da Administração Direta Municipal"
+   },
+   {
+    "codigo": "202650040001",
+    "autor": "COM. CULTURA",
+    "tipo": "Emenda de Comissão",
+    "mes": "2026-12",
+    "valor": 10000000,
+    "area": "Cultura",
+    "favorecido": "INSTITUTO CULTURAL PAULO MANICA",
+    "natureza": "Associação Privada"
    },
    {
     "codigo": "202644150005",

@@ -2,15 +2,15 @@
 fotos: 10 de 10
 mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins': 'Vice-presidente da Câmara', 'Naldo Do Bodeguita': 'Presidente da Câmara', 'Professor Fernando': '1º Secretário da Câmara'}
   Alexandre Da Regional 434 proposituras
-  Arlindo Martins 464 proposituras
+  Arlindo Martins 465 proposituras
   Daniel Machado 557 proposituras
-  Naldo Do Bodeguita 368 proposituras
+  Naldo Do Bodeguita 370 proposituras
   Professor Fernando 444 proposituras
   Zequinha 408 proposituras
-  Leandro Mancha 420 proposituras
+  Leandro Mancha 424 proposituras
   Lucas De Oliveira Pereira 170 proposituras
   Lucas Abbasi 284 proposituras
-  William Thor 557 proposituras
+  William Thor 564 proposituras
   Sessão Extraordinária Nº 1/2025 chamadas: 0 []
   Sessão Ordinária Nº 1/2025 chamadas: 0 []
   Sessão Extraordinária Nº 2/2025 chamadas: 0 []
