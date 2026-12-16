@@ -4,7 +4,7 @@ mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins':
   Alexandre Da Regional 434 proposituras
   Arlindo Martins 465 proposituras
   Daniel Machado 557 proposituras
-  Naldo Do Bodeguita 370 proposituras
+  Naldo Do Bodeguita 372 proposituras
   Professor Fernando 444 proposituras
   Zequinha 408 proposituras
   Leandro Mancha 424 proposituras
