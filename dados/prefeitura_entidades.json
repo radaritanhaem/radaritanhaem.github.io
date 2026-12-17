@@ -1,9 +1,9 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-16",
+ "coletado_em": "2026-12-17",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
- "total": 2649136124,
+ "total": 2650686124,
  "cnpjs_conferidos": 582,
  "entidades": [
   {
@@ -298,8 +298,8 @@
     "2026-04": 6608334,
     "2026-03": 6608334,
     "2026-02": 6608334,
-    "2026-01": 6608334,
-    "2026-09": 6608334
+    "2026-09": 6608334,
+    "2026-01": 6608334
    },
    "mod": [
     [
@@ -1161,6 +1161,38 @@
    "obj": []
   },
   {
+   "cnpj": "46.578.175/0001-81",
+   "nome": "ABRIGO A VELHICE ALLAN KARDEC",
+   "nome_receita": "ABRIGO A VELHICE ALLAN KARDEC",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 3100000,
+   "n": 2,
+   "un": [
+    [
+     "SECRETARIA DE SAÚDE-FDO MUNICIPAL SAÚDE",
+     3100000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
+     3100000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1550000,
+    "2026-11": 1550000
+   },
+   "mod": [
+    [
+     "Inexigibilidade",
+     3100000
+    ]
+   ],
+   "obj": []
+  },
+  {
    "cnpj": "00.474.973/0001-62",
    "nome": "ECAD - ESCRIT CENTRAL DE ARREC E DISTRIB",
    "nome_receita": "ESCRITORIO CENTRAL DE ARRECADACAO E DISTRIBUICAO ECAD",
@@ -1235,37 +1267,6 @@
      1769000
     ]
    ]
-  },
-  {
-   "cnpj": "46.578.175/0001-81",
-   "nome": "ABRIGO A VELHICE ALLAN KARDEC",
-   "nome_receita": "ABRIGO A VELHICE ALLAN KARDEC",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 1550000,
-   "n": 1,
-   "un": [
-    [
-     "SECRETARIA DE SAÚDE-FDO MUNICIPAL SAÚDE",
-     1550000
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
-     1550000
-    ]
-   ],
-   "mes": {
-    "2026-11": 1550000
-   },
-   "mod": [
-    [
-     "Inexigibilidade",
-     1550000
-    ]
-   ],
-   "obj": []
   },
   {
    "cnpj": "71.556.351/0001-21",
