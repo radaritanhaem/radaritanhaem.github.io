@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-20 08:56",
+ "coletado_em": "2026-12-21 09:08",
  "total_portal": 146,
  "ano_min": 2025,
  "licitacoes": [
@@ -38,7 +38,14 @@
      "url": "/Licitacao?id=886&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 24620.75,
+    "homologado": null,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": []
+   }
   },
   {
    "id": 214,
@@ -75,7 +82,14 @@
      "url": "/Licitacao?id=871&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 22850.4,
+    "homologado": null,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": []
+   }
   },
   {
    "id": 211,
@@ -132,7 +146,21 @@
      "url": "/Licitacao?id=856&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 464550.0,
+    "homologado": 318300.0,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Pregão - Eletrônico",
+    "amparo": "Lei 14.133/2021, Art. 28, I",
+    "vencedores": [
+     {
+      "nome": "WERNETECH INFORMATICA LTDA",
+      "cnpj": "33479392000172",
+      "valor": 318300.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 208,
@@ -169,7 +197,21 @@
      "url": "/Licitacao?id=805&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 47808.54,
+    "homologado": 32320.0,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "STREMATEC SOLUCOES E TECNOLOGIA LTDA",
+      "cnpj": "14163733000151",
+      "valor": 32320.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 205,
@@ -234,7 +276,33 @@
      "url": "/Licitacao?id=826&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 75326.12,
+    "homologado": 73339.8,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Pregão - Eletrônico",
+    "amparo": "Lei 14.133/2021, Art. 28, I",
+    "vencedores": [
+     {
+      "nome": "MCR SISTEMAS E CONSULTORIA LTDA",
+      "cnpj": "04198254000117",
+      "valor": 69676.0,
+      "itens": 1
+     },
+     {
+      "nome": "CDS SOLUTIONS LTDA",
+      "cnpj": "61458397000154",
+      "valor": 2263.8,
+      "itens": 1
+     },
+     {
+      "nome": "NOBUG SOLUCOES EM TECNOLOGIA LTDA",
+      "cnpj": "37909070000177",
+      "valor": 1400.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 202,
@@ -279,7 +347,21 @@
      "url": "/Licitacao?id=775&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 2266.67,
+    "homologado": 400.0,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "SOLARA SOLUTIONS LTDA",
+      "cnpj": "57331101000162",
+      "valor": 400.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 199,
@@ -324,7 +406,81 @@
      "url": "/Licitacao?id=754&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 49491.08,
+    "homologado": 31760.97,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "MMC SERVICOS DIVERSOS LTDA",
+      "cnpj": "54349003000164",
+      "valor": 8000.0,
+      "itens": 1
+     },
+     {
+      "nome": "DIGITALI SOCIAL",
+      "cnpj": "28688247000161",
+      "valor": 6000.0,
+      "itens": 1
+     },
+     {
+      "nome": "MAK COMERCIO E DISTRIBUIDORA LTDA",
+      "cnpj": "49506420000133",
+      "valor": 4614.27,
+      "itens": 25
+     },
+     {
+      "nome": "Y S DIAS COMERCIO DE PAPELARIA",
+      "cnpj": "36310930000199",
+      "valor": 4402.4,
+      "itens": 4
+     },
+     {
+      "nome": "LUPIAN ATACADO E VAREJO LTDA",
+      "cnpj": "55808167000175",
+      "valor": 4000.0,
+      "itens": 6
+     },
+     {
+      "nome": "DYFAL COMERCIO DE VARIEDADES B2G LTDA",
+      "cnpj": "48760218000170",
+      "valor": 2064.1000000000004,
+      "itens": 3
+     },
+     {
+      "nome": "DARLU INDUSTRIA TEXTIL LTDA",
+      "cnpj": "40223106000179",
+      "valor": 1350.0,
+      "itens": 1
+     },
+     {
+      "nome": "RICPEL COMERCIO E DISTRIBUIDORA LTDA",
+      "cnpj": "42124513000154",
+      "valor": 549.0,
+      "itens": 1
+     },
+     {
+      "nome": "LUIZ CLAUDIO CASTREQUINI",
+      "cnpj": "38240496000143",
+      "valor": 307.0,
+      "itens": 1
+     },
+     {
+      "nome": "54.309.900 CARLA GOULART ALVES",
+      "cnpj": "54309900000144",
+      "valor": 300.0,
+      "itens": 1
+     },
+     {
+      "nome": "44.466.275 LILIANE ALESSANDRA GOMES DE SOUZA ALVES",
+      "cnpj": "44466275000190",
+      "valor": 174.2,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 197,
@@ -365,7 +521,21 @@
      "url": "/Licitacao?id=725&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 26177.95,
+    "homologado": 14000.0,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "SOUZA TECH SERVICE LTDA",
+      "cnpj": "50409562000161",
+      "valor": 14000.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 194,
@@ -402,7 +572,21 @@
      "url": "/Licitacao?id=707&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 593738.31,
+    "homologado": 498000.0,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Pregão - Eletrônico",
+    "amparo": "Lei 14.133/2021, Art. 28, I",
+    "vencedores": [
+     {
+      "nome": "I T SISTEMAS ELETRONICOS E INFORMATIZADOS LTDA",
+      "cnpj": "01836497000145",
+      "valor": 498000.0,
+      "itens": 2
+     }
+    ]
+   }
   },
   {
    "id": 191,
@@ -451,7 +635,21 @@
      "url": "/Licitacao?id=733&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 239847.6,
+    "homologado": 239533.21,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Pregão - Eletrônico",
+    "amparo": "Lei 14.133/2021, Art. 28, I",
+    "vencedores": [
+     {
+      "nome": "HOTEL A JATO AGENCIA DE VIAGENS E TURISMO LTDA",
+      "cnpj": "51810293000294",
+      "valor": 239533.208,
+      "itens": 4
+     }
+    ]
+   }
   },
   {
    "id": 188,
@@ -484,7 +682,63 @@
      "url": "/Licitacao?id=677&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 62035.79,
+    "homologado": 22639.05,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "LA LUNA COMERCIO DE PRODUTOS E ACESSORIOS LTDA",
+      "cnpj": "18112610000142",
+      "valor": 4635.3,
+      "itens": 5
+     },
+     {
+      "nome": "MAK COMERCIO E DISTRIBUIDORA LTDA",
+      "cnpj": "49506420000133",
+      "valor": 3845.9,
+      "itens": 6
+     },
+     {
+      "nome": "AMORIM PRODUTOS DE HIGIENE E LIMPEZA LTDA",
+      "cnpj": "61908002000178",
+      "valor": 3798.45,
+      "itens": 9
+     },
+     {
+      "nome": "SHOPINGA COMERCIO DE MATERIAIS E EQUIPAMENTOS LTDA",
+      "cnpj": "49728772000133",
+      "valor": 3465.0,
+      "itens": 1
+     },
+     {
+      "nome": "RC IMPORTACOES E COMERCIO DE DECORACAO LTDA",
+      "cnpj": "65763322000138",
+      "valor": 2738.4,
+      "itens": 5
+     },
+     {
+      "nome": "FLASH COMERCIO DE PRODUTOS DE HIGIENE LTDA",
+      "cnpj": "19827002000187",
+      "valor": 2500.0,
+      "itens": 1
+     },
+     {
+      "nome": "MY LICITA SOLUCOES INTEGRADAS LTDA",
+      "cnpj": "52715266000114",
+      "valor": 856.0,
+      "itens": 1
+     },
+     {
+      "nome": "FERRALLY - COMERCIO DE EMBALAGENS LTDA",
+      "cnpj": "00528262000123",
+      "valor": 800.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 185,
@@ -517,7 +771,39 @@
      "url": "/Licitacao?id=665&handler=Imagem"
     }
    ],
-   "pncp_dados": null
+   "pncp_dados": {
+    "estimado": 36039.96,
+    "homologado": 15099.4,
+    "situacao": "Divulgada no PNCP",
+    "modalidade_pncp": "Dispensa",
+    "amparo": "Lei 14.133/2021, Art. 75, II",
+    "vencedores": [
+     {
+      "nome": "ACRILEVE PERSONALIZADOS LTDA",
+      "cnpj": "63096797000192",
+      "valor": 5999.8,
+      "itens": 1
+     },
+     {
+      "nome": "OPUS LICITACOES E SERVICOS LTDA",
+      "cnpj": "14842179000139",
+      "valor": 5559.6,
+      "itens": 1
+     },
+     {
+      "nome": "IBIPORA ADESIVOS LTDA",
+      "cnpj": "45005979000129",
+      "valor": 3090.0,
+      "itens": 2
+     },
+     {
+      "nome": "INDUSTRIA FENIX CORTE A LASER LTDA",
+      "cnpj": "13759849000195",
+      "valor": 450.0,
+      "itens": 1
+     }
+    ]
+   }
   },
   {
    "id": 182,
