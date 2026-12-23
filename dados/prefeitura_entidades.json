@@ -1,9 +1,9 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-21",
+ "coletado_em": "2026-12-23",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
- "total": 2706369305,
+ "total": 2801131543,
  "cnpjs_conferidos": 583,
  "entidades": [
   {
@@ -12,18 +12,18 @@
    "nome_receita": "ASSOCIACAO HOSPITALAR DO BRASIL",
    "tipo": "Associação",
    "natureza_juridica": "Associação Privada",
-   "pago": 961138271,
-   "n": 11,
+   "pago": 1055900509,
+   "n": 12,
    "un": [
     [
      "SECRETARIA DE SAÚDE-FDO MUNICIPAL SAÚDE",
-     961138271
+     1055900509
     ]
    ],
    "nat": [
     [
      "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     520727531
+     615489769
     ],
     [
      "3.3.90.39 - SERVIÇO MÉDICO-HOSPITALAR, ODONTOLÓGICO E LABORATORIAIS",
@@ -35,6 +35,7 @@
     ]
    ],
    "mes": {
+    "2026-12": 94762238,
     "2026-11": 92663509,
     "2026-10": 84181176,
     "2026-09": 88725833,
@@ -50,13 +51,13 @@
    "mod": [
     [
      "Inexigibilidade",
-     961138271
+     1055900509
     ]
    ],
    "obj": [
     [
      "Outras Prestações de Serviço",
-     961138271
+     1055900509
     ]
    ]
   },
@@ -299,8 +300,8 @@
     "2026-04": 6608334,
     "2026-03": 6608334,
     "2026-02": 6608334,
-    "2026-01": 6608334,
-    "2026-09": 6608334
+    "2026-09": 6608334,
+    "2026-01": 6608334
    },
    "mod": [
     [
@@ -716,8 +717,8 @@
     "2026-04": 1181161,
     "2026-03": 1181161,
     "2026-02": 1181161,
-    "2026-10": 1181161,
-    "2026-01": 1181161
+    "2026-01": 1181161,
+    "2026-10": 1181161
    },
    "mod": [
     [

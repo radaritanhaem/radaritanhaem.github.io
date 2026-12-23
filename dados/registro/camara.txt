@@ -2,7 +2,7 @@
 fotos: 10 de 10
 mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins': 'Vice-presidente da Câmara', 'Naldo Do Bodeguita': 'Presidente da Câmara', 'Professor Fernando': '1º Secretário da Câmara'}
   Alexandre Da Regional 434 proposituras
-  Arlindo Martins 468 proposituras
+  Arlindo Martins 471 proposituras
   Daniel Machado 557 proposituras
   Naldo Do Bodeguita 373 proposituras
   Professor Fernando 444 proposituras
@@ -106,6 +106,7 @@ mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins':
   Sessão Ordinária Nº 77/2026 chamadas: 2 [10, 10]
   Sessão Ordinária Nº 78/2026 chamadas: 1 [10]
   Sessão Ordinária Nº 79/2026 chamadas: 0 []
+  Sessão Extraordinária Nº 17/2026 chamadas: 0 []
 ok
 None | relatorio: [] | ata: [] | OK
 None | relatorio: [] | ata: [] | OK
