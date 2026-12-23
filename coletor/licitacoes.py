@@ -50,12 +50,34 @@ def pagina(n):
         })
     return itens, int(tot.group(1).replace(".", "")) if tot else None
 
+LIMITE_PNCP = 12 * 60  # segundos: o PNCP às vezes fica lento e já segurou o robô por 1 hora
+FALHAS = 0  # falhas seguidas do PNCP; depois de 3, desiste por hoje
+INICIO = time.time()
+
+class PncpFora(Exception):
+    pass
+
 def pncp_json(path):
+    """Consulta o PNCP. Sem resposta (ou tempo esgotado), avisa quem chamou para manter o valor já conhecido."""
+    global FALHAS
+    if FALHAS >= 3 or time.time() - INICIO > LIMITE_PNCP:
+        raise PncpFora(path)
     try:
-        return json.loads(get(PNCP + path))
+        r = json.loads(get(PNCP + path))
+        FALHAS = 0
+        return r
     except Exception as e:
         print("  pncp sem resposta:", path, e, file=sys.stderr)
-        return None
+        FALHAS += 1
+        raise PncpFora(path)
+
+def anteriores():
+    """Valores do PNCP já coletados antes (dados/licitacoes.json), por licitação."""
+    try:
+        d = json.load(open("dados/licitacoes.json", encoding="utf-8"))
+        return {l["pncp"]: l["pncp_dados"] for l in d["licitacoes"] if l.get("pncp") and l.get("pncp_dados")}
+    except (OSError, ValueError, KeyError):
+        return {}
 
 def detalhes_pncp(ano, seq):
     c = pncp_json(f"/consulta/v1/orgaos/{CNPJ}/compras/{ano}/{seq}")
@@ -99,12 +121,19 @@ def main():
         raise RuntimeError(f"licitacoes: li {len(todas)} mas o portal diz {total}")
     print(len(todas), "licitacoes no portal")
     sel = [l for l in todas if l["data"] and int(l["data"][-4:]) >= ano_min]
+    antes, mantidas = anteriores(), 0
     for l in sel:
         if l["pncp"]:
-            l["pncp_dados"] = detalhes_pncp(l["pncp_ano"], l["pncp_seq"])
+            try:
+                l["pncp_dados"] = detalhes_pncp(l["pncp_ano"], l["pncp_seq"]) or antes.get(l["pncp"])
+            except PncpFora:
+                l["pncp_dados"] = antes.get(l["pncp"])  # nunca troca um valor bom por vazio
+                mantidas += 1
         print(" ", l["data"], l["titulo"][:60], "|", (l.get("pncp_dados") or {}).get("homologado"))
     json.dump({"coletado_em": time.strftime("%Y-%m-%d %H:%M"), "total_portal": total, "ano_min": ano_min,
                "licitacoes": sel}, open(saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if mantidas:
+        print(f"PNCP sem resposta: {mantidas} licitações ficaram com os últimos valores conhecidos")
     print("ok", len(sel))
 
 if __name__ == "__main__":

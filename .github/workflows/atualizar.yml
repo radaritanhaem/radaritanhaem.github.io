@@ -24,7 +24,7 @@ jobs:
   coletar:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 230   # maior que a soma dos limites de cada passo
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,6 +38,7 @@ jobs:
       - name: Guardar a versão publicada
         run: cp site/camara/dados-site.json /tmp/anterior.json
       - name: Vereadores, propostas e presença
+        timeout-minutes: 60
         # o site da Câmara às vezes sai do ar de madrugada: tenta 3 vezes; se não der, segue com os últimos dados bons da Câmara
         continue-on-error: true
         run: |
@@ -52,11 +53,13 @@ jobs:
           git checkout -- dados/dados.json dados/verificacao.json 2>/dev/null || true
           exit 1
       - name: Licitações (Câmara + PNCP)
+        timeout-minutes: 20
         continue-on-error: true
         run: |
           python coletor/licitacoes.py /tmp/licitacoes.json 2025 > dados/registro/licitacoes.txt 2>&1 && mv /tmp/licitacoes.json dados/licitacoes.json; s=$?
           tail -20 dados/registro/licitacoes.txt; exit $s
       - name: Folha de pagamento (Portal da Transparência)
+        timeout-minutes: 15
         # se o portal estiver fora do ar, segue com a última folha boa
         # o relatório de cada coleta fica em dados/registro/ para conferência
         continue-on-error: true
@@ -65,6 +68,7 @@ jobs:
           python coletor/folha.py /tmp/folha.json > dados/registro/folha.txt 2>&1 && mv /tmp/folha.json dados/folha.json; s=$?
           tail -40 dados/registro/folha.txt; exit $s
       - name: Prefeitura - gasto pago por secretaria (Dados Abertos)
+        timeout-minutes: 15
         # se o portal estiver fora do ar ou vier incompleto, segue com os últimos dados bons
         continue-on-error: true
         run: |
@@ -72,34 +76,42 @@ jobs:
           (python coletor/prefeitura.py despesas /tmp/pref.json && python coletor/prefeitura.py aceitar /tmp/pref.json dados/prefeitura_despesas.json) > dados/registro/prefeitura.txt 2>&1; s=$?
           tail -40 dados/registro/prefeitura.txt; exit $s
       - name: Prefeitura - compras e licitações homologadas (Dados Abertos)
+        timeout-minutes: 10
         continue-on-error: true
         run: |
           mkdir -p dados/registro
           (python coletor/prefeitura.py compras /tmp/compras.json && python coletor/prefeitura.py aceitar-compras /tmp/compras.json dados/prefeitura_compras.json) > dados/registro/compras.txt 2>&1; s=$?
           tail -40 dados/registro/compras.txt; exit $s
       - name: Prefeitura - secretários e conferência com o TCE-SP
+        timeout-minutes: 12
         continue-on-error: true
         run: |
           python coletor/prefeitura.py secretarios /tmp/sec.json && mv /tmp/sec.json dados/prefeitura_secretarios.json
           python coletor/prefeitura.py conferir dados/prefeitura_despesas.json /tmp/conf.json && mv /tmp/conf.json dados/prefeitura_conferencia.json
       - name: Prefeitura - associações e entidades sem fins lucrativos que receberam
+        timeout-minutes: 15
         # confere a natureza jurídica de cada CNPJ que recebeu (cadastro da Receita); só consulta CNPJs novos
         continue-on-error: true
         run: python coletor/entidades.py dados/prefeitura_despesas.json /tmp/ent.json && mv /tmp/ent.json dados/prefeitura_entidades.json
       - name: Prefeitura na Justiça - precatórios na fila (Tesouro Nacional, RGF)
+        timeout-minutes: 6
         continue-on-error: true
         run: python coletor/justica.py /tmp/prec.json && mv /tmp/prec.json dados/prefeitura_precatorios.json
       - name: Emendas parlamentares (CGU, ALESP e TCE-SP)
+        timeout-minutes: 15
         continue-on-error: true
         run: python coletor/emendas.py /tmp/emendas.json && mv /tmp/emendas.json dados/emendas.json
       - name: Alertas do Tribunal de Contas (TCE-SP) para Prefeitura, Câmara e ITAPREV
+        timeout-minutes: 10
         # comunicados oficiais de alerta (LRF art. 59) + painel Visor; se o TCE estiver fora do ar, fica a última versão
         continue-on-error: true
         run: python coletor/tce_alertas.py /tmp/alertas.json && mv /tmp/alertas.json dados/tce_alertas.json
       - name: Previdência (ITAPREV) - entra e sai, mês a mês (TCE-SP)
+        timeout-minutes: 10
         continue-on-error: true
         run: python coletor/itaprev.py tce /tmp/ita_tce.json && mv /tmp/ita_tce.json dados/itaprev_tce.json
       - name: Previdência (ITAPREV) - pagamentos, compras e folha (portal do instituto)
+        timeout-minutes: 12
         continue-on-error: true
         run: |
           mkdir -p dados/registro

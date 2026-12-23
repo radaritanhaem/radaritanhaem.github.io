@@ -477,7 +477,8 @@ def pagina_entidades():
                   f"Associações e entidades sem fins lucrativos que receberam pagamentos da Prefeitura de Itanhaém em {ano}.", ativo="/prefeitura/")
 
 # ---------- Emendas parlamentares ----------
-SIGLAS_AUTOR = {"COM. DA SAUDE": "Comissão de Saúde (Câmara dos Deputados)",
+SIGLAS_AUTOR = {"COM. CULTURA": "Comissão de Cultura (Câmara dos Deputados)",
+                "COM. DA SAUDE": "Comissão de Saúde (Câmara dos Deputados)",
                 "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Câmara dos Deputados)",
                 "COM. ASSUNTOS SOCIAIS": "Comissão de Assuntos Sociais (Senado)"}
 
@@ -834,7 +835,7 @@ def pagina_itaprev():
     bloco_folha = ""
     if folha:
         g = folha["grupos"]
-        cards = "".join(f"""<div><b>{x['pessoas']:,}</b><span>{e(x['nome'])}<br>média de {reais(x['media_bruto'])} por mês</span></div>""".replace(",", ".", 1)
+        cards = "".join(f"""<div><b>{str(f"{x['pessoas']:,}").replace(",", ".")}</b><span>{e(x['nome'])}<br>média de {reais(x['media_bruto'])} por mês</span></div>"""
                         for x in g)
         faixas = folha["faixas"]; mxf = max(f["n"] for f in faixas) or 1
         fx = "".join(f"""<li><span class="linha-r"><span class="nm">{e(f['nome'])}</span><span class="v">{f['n']} pessoas</span></span><div class="barra"><i style="width:{100*f['n']/mxf:.1f}%"></i></div></li>""" for f in faixas)
@@ -861,7 +862,7 @@ def pagina_itaprev():
     tabela_emp = "".join(f"<tr><td>{e(n.title() if n.isupper() else n)}<div class='small muted'>{e(nat)}</div></td><td class='r'>{reais(v)}</td></tr>" for (n, c, nat), v in emp.most_common(12))
     corpo = f"""<section class="cab-lista"><span class="eyebrow" style="color:var(--accent)">Raio-X da Previdência</span>
 <h1>Para onde vai o dinheiro da aposentadoria dos servidores</h1>
-<p>O <b>ITAPREV</b> (Itanhaém Prev) é o instituto que paga as aposentadorias e pensões dos servidores municipais. Ele recebe contribuições dos servidores e da Prefeitura e da Câmara. Dados oficiais do <a href="https://transparenciaonline.gcaspp.com/home" target="_blank" rel="noopener">Portal da Transparência do instituto</a> e do <a href="https://transparencia.tce.sp.gov.br" target="_blank" rel="noopener">Tribunal de Contas (TCE-SP)</a>.</p></section>
+<p>O <b>ITAPREV</b> (Itanhaém Prev) é o instituto que paga as aposentadorias e pensões dos servidores municipais. Ele recebe contribuições dos servidores e da Prefeitura e da Câmara. Dados oficiais do <a href="https://transparenciaonline.gcaspp.com/home" target="_blank" rel="noopener">Portal da Transparência do instituto</a> e do <a href="https://transparencia.tce.sp.gov.br" target="_blank" rel="noopener">Tribunal de Contas (TCE-SP)</a>. Pagamentos do instituto atualizados em {data_br(d['coletado_em'])}.</p></section>
 {bloco_alertas('itaprev')}
 <div class="tiles-p">
 <div><b>{mi(d['total'])}</b><span>pagos pelo instituto em {ano}</span></div>
