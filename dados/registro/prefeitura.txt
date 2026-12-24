@@ -1,2 +1,2 @@
-despesas 2026: 15813 pagamentos, R$ 577,856,739.30 (bate com o portal)
-aceito: 15813 pagamentos
+despesas 2026: 16167 pagamentos, R$ 593,637,754.72 (bate com o portal)
+aceito: 16167 pagamentos
