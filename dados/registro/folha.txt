@@ -1,3 +1,4 @@
+  tentativa 1 JULHO leitura incompleta: None None
 meses disponíveis: ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO']
   JANEIRO 76 pessoas
   FEVEREIRO 80 pessoas
