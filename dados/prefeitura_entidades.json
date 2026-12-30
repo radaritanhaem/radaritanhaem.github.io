@@ -1,10 +1,10 @@
 {
  "exercicio": 2026,
- "coletado_em": "2026-12-29",
+ "coletado_em": "2026-12-30",
  "fonte": "https://dadosabertos.itanhaem.sp.gov.br/filtros-despesasorcamentarias",
  "cadastro": "Receita Federal (natureza jurídica), via minhareceita.org / BrasilAPI",
- "total": 2801131543,
- "cnpjs_conferidos": 583,
+ "total": 2856985411,
+ "cnpjs_conferidos": 588,
  "entidades": [
   {
    "cnpj": "06.087.219/0001-56",
@@ -155,18 +155,18 @@
    "nome_receita": "INSTITUTO ANGLICANO DE ITANHAEM",
    "tipo": "Associação",
    "natureza_juridica": "Associação Privada",
-   "pago": 104252720,
-   "n": 11,
+   "pago": 113730240,
+   "n": 12,
    "un": [
     [
      "SECRETARIA DE EDUCAÇÃO",
-     104252720
+     113730240
     ]
    ],
    "nat": [
     [
      "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     104252720
+     113730240
     ]
    ],
    "mes": {
@@ -178,17 +178,60 @@
     "2026-05": 9477520,
     "2026-04": 9477520,
     "2026-03": 9477520,
-    "2026-12": 9477520,
+    "2026-12": 18955040,
     "2026-11": 9477520,
     "2026-02": 9477520
    },
    "mod": [
     [
      "Outros/Não Aplicável",
-     104252720
+     113730240
     ]
    ],
    "obj": []
+  },
+  {
+   "cnpj": "08.992.727/0001-04",
+   "nome": "ASS.DOSPROD.RURAIS DAMICROBACIAHIDRO.DO RIO BRANCO",
+   "nome_receita": "ASSOCIACAO DOS PRODUTORES RURAIS DA MICROBACIA HIDROGRAFICA DO RIO BRANCO, PESCADORES ARTESANAIS, AQUICULTORES E INDIGENAS DE ITANHAEM E REGIAO",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 105624536,
+   "n": 21,
+   "un": [
+    [
+     "SECRETARIA DE EDUCAÇÃO",
+     105624536
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.30 - OUTROS MATERIAIS DE CONSUMO",
+     87421322
+    ],
+    [
+     "3.3.90.30 - GÊNEROS DE ALIMENTAÇÃO",
+     18203214
+    ]
+   ],
+   "mes": {
+    "2026-12": 35469586,
+    "2026-11": 35870758,
+    "2026-09": 8659368,
+    "2026-08": 25624824
+   },
+   "mod": [
+    [
+     "Inexigibilidade",
+     105624536
+    ]
+   ],
+   "obj": [
+    [
+     "Gêneros Alimentícios",
+     105624536
+    ]
+   ]
   },
   {
    "cnpj": "45.087.327/0001-80",
@@ -310,48 +353,6 @@
     ]
    ],
    "obj": []
-  },
-  {
-   "cnpj": "08.992.727/0001-04",
-   "nome": "ASS.DOSPROD.RURAIS DAMICROBACIAHIDRO.DO RIO BRANCO",
-   "nome_receita": "ASSOCIACAO DOS PRODUTORES RURAIS DA MICROBACIA HIDROGRAFICA DO RIO BRANCO, PESCADORES ARTESANAIS, AQUICULTORES E INDIGENAS DE ITANHAEM E REGIAO",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 70154950,
-   "n": 15,
-   "un": [
-    [
-     "SECRETARIA DE EDUCAÇÃO",
-     70154950
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.30 - OUTROS MATERIAIS DE CONSUMO",
-     51951736
-    ],
-    [
-     "3.3.90.30 - GÊNEROS DE ALIMENTAÇÃO",
-     18203214
-    ]
-   ],
-   "mes": {
-    "2026-11": 35870758,
-    "2026-09": 8659368,
-    "2026-08": 25624824
-   },
-   "mod": [
-    [
-     "Inexigibilidade",
-     70154950
-    ]
-   ],
-   "obj": [
-    [
-     "Gêneros Alimentícios",
-     70154950
-    ]
-   ]
   },
   {
    "cnpj": "10.396.726/0001-49",
@@ -542,22 +543,23 @@
    "nome_receita": "INSTITUTO BRAZOLIN",
    "tipo": "Associação",
    "natureza_juridica": "Associação Privada",
-   "pago": 23500000,
-   "n": 7,
+   "pago": 25750000,
+   "n": 8,
    "un": [
     [
      "SECRETARIA DE ESPORTES E LAZER",
-     23500000
+     25750000
     ]
    ],
    "nat": [
     [
      "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     23500000
+     25750000
     ]
    ],
    "mes": {
     "2026-07": 12250000,
+    "2026-12": 2250000,
     "2026-11": 2250000,
     "2026-10": 2250000,
     "2026-09": 2250000,
@@ -566,7 +568,7 @@
    "mod": [
     [
      "Outros/Não Aplicável",
-     23500000
+     25750000
     ]
    ],
    "obj": []
@@ -608,21 +610,22 @@
    "nome_receita": "SINDICATO DOS EMPREG.EM.EMP.DE COMP.VEN.LOC.E ADM.DE IMOV.RES.E.COM.DE S.P.GUAR.BAR.DIAD.E S.CAET.",
    "tipo": "Sindicato / entidade sindical",
    "natureza_juridica": "Entidade Sindical",
-   "pago": 15195185,
-   "n": 11,
+   "pago": 16591236,
+   "n": 12,
    "un": [
     [
      "SECRETARIA DE ADMINISTRAÇÃO",
-     15195185
+     16591236
     ]
    ],
    "nat": [
     [
      "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
-     15195185
+     16591236
     ]
    ],
    "mes": {
+    "2026-12": 1396051,
     "2026-11": 1396051,
     "2026-10": 1396051,
     "2026-09": 1396051,
@@ -637,7 +640,48 @@
    "mod": [
     [
      "Dispensa",
-     15195185
+     16591236
+    ]
+   ],
+   "obj": []
+  },
+  {
+   "cnpj": "50.332.857/0001-87",
+   "nome": "IRMANDADE SANTA CASA DE MISERICORDIA DE ITANHAEM",
+   "nome_receita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITANHAEM",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 14253032,
+   "n": 12,
+   "un": [
+    [
+     "SECRETARIA DE SAÚDE-FDO MUNICIPAL SAÚDE",
+     14253032
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
+     14253032
+    ]
+   ],
+   "mes": {
+    "2026-12": 1220711,
+    "2026-11": 1220711,
+    "2026-09": 1181161,
+    "2026-08": 2362322,
+    "2026-06": 1181161,
+    "2026-05": 1181161,
+    "2026-04": 1181161,
+    "2026-03": 1181161,
+    "2026-02": 1181161,
+    "2026-01": 1181161,
+    "2026-10": 1181161
+   },
+   "mod": [
+    [
+     "Dispensa",
+     14253032
     ]
    ],
    "obj": []
@@ -687,46 +731,6 @@
      13799000
     ]
    ]
-  },
-  {
-   "cnpj": "50.332.857/0001-87",
-   "nome": "IRMANDADE SANTA CASA DE MISERICORDIA DE ITANHAEM",
-   "nome_receita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE ITANHAEM",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 13032321,
-   "n": 11,
-   "un": [
-    [
-     "SECRETARIA DE SAÚDE-FDO MUNICIPAL SAÚDE",
-     13032321
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
-     13032321
-    ]
-   ],
-   "mes": {
-    "2026-11": 1220711,
-    "2026-09": 1181161,
-    "2026-08": 2362322,
-    "2026-06": 1181161,
-    "2026-05": 1181161,
-    "2026-04": 1181161,
-    "2026-03": 1181161,
-    "2026-02": 1181161,
-    "2026-01": 1181161,
-    "2026-10": 1181161
-   },
-   "mod": [
-    [
-     "Dispensa",
-     13032321
-    ]
-   ],
-   "obj": []
   },
   {
    "cnpj": "62.658.984/0003-11",
@@ -918,6 +922,50 @@
    "obj": []
   },
   {
+   "cnpj": "26.245.042/0001-86",
+   "nome": "ASSOC.COM.ESP.CULT.EDUC.ASSIST. CRESCER E VIVER COM ITANHAÉM",
+   "nome_receita": "ASSOCIACAO COMUNITARIA, ESPORTIVA, CULTURAL, EDUCACIONAL, E ASSISTENCIAL CRESCER E VIVER COM ITANHAEM",
+   "tipo": "Associação",
+   "natureza_juridica": "Associação Privada",
+   "pago": 7300000,
+   "n": 7,
+   "un": [
+    [
+     "SECRETARIA DE ESPORTES E LAZER",
+     6300000
+    ],
+    [
+     "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
+     1000000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
+     6300000
+    ],
+    [
+     "3.3.90.31 - PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS",
+     1000000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1000000,
+    "2026-11": 1050000,
+    "2026-10": 1050000,
+    "2026-09": 1050000,
+    "2026-08": 2100000,
+    "2026-07": 1050000
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     7300000
+    ]
+   ],
+   "obj": []
+  },
+  {
    "cnpj": "29.575.415/0001-75",
    "nome": "ARTE SUAVE PARA A VIDA",
    "nome_receita": "ARTE SUAVE PARA A VIDA",
@@ -953,61 +1001,27 @@
    "obj": []
   },
   {
-   "cnpj": "26.245.042/0001-86",
-   "nome": "ASSOC.COM.ESP.CULT.EDUC.ASSIST. CRESCER E VIVER COM ITANHAÉM",
-   "nome_receita": "ASSOCIACAO COMUNITARIA, ESPORTIVA, CULTURAL, EDUCACIONAL, E ASSISTENCIAL CRESCER E VIVER COM ITANHAEM",
-   "tipo": "Associação",
-   "natureza_juridica": "Associação Privada",
-   "pago": 6300000,
-   "n": 6,
-   "un": [
-    [
-     "SECRETARIA DE ESPORTES E LAZER",
-     6300000
-    ]
-   ],
-   "nat": [
-    [
-     "3.3.90.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA",
-     6300000
-    ]
-   ],
-   "mes": {
-    "2026-11": 1050000,
-    "2026-10": 1050000,
-    "2026-09": 1050000,
-    "2026-08": 2100000,
-    "2026-07": 1050000
-   },
-   "mod": [
-    [
-     "Outros/Não Aplicável",
-     6300000
-    ]
-   ],
-   "obj": []
-  },
-  {
    "cnpj": "58.259.771/0001-88",
    "nome": "MITRA DIOCESANA DE SANTOS",
    "nome_receita": "MITRA DIOCESANA DE SANTOS",
    "tipo": "Organização religiosa",
    "natureza_juridica": "Organização Religiosa",
-   "pago": 5200000,
-   "n": 7,
+   "pago": 6240000,
+   "n": 8,
    "un": [
     [
      "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
-     5200000
+     6240000
     ]
    ],
    "nat": [
     [
      "3.3.90.39 - LOCAÇÃO DE IMÓVEIS",
-     5200000
+     6240000
     ]
    ],
    "mes": {
+    "2026-12": 1040000,
     "2026-11": 1040000,
     "2026-10": 1040000,
     "2026-09": 1040000,
@@ -1016,7 +1030,7 @@
    "mod": [
     [
      "Dispensa",
-     5200000
+     6240000
     ]
    ],
    "obj": []
@@ -1953,6 +1967,130 @@
     [
      "Outros/Não Aplicável",
      1000045
+    ]
+   ],
+   "obj": []
+  },
+  {
+   "cnpj": "63.293.433/0001-00",
+   "nome": "COLETIVO DE FOTOGRAFOS DE ITANHAEM",
+   "nome_receita": "COLETIVO DE FOTOGRAFOS DE ITANHAEM",
+   "tipo": "Associação",
+   "natureza_juridica": "Associacao Privada",
+   "pago": 1000000,
+   "n": 1,
+   "un": [
+    [
+     "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
+     1000000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.31 - PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS",
+     1000000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1000000
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     1000000
+    ]
+   ],
+   "obj": []
+  },
+  {
+   "cnpj": "07.164.024/0001-25",
+   "nome": "U. A. I. - UNIAO DOS AMIGOS INDEPENDENTES",
+   "nome_receita": "U. A. I. - UNIAO DOS AMIGOS INDEPENDENTES",
+   "tipo": "Associação",
+   "natureza_juridica": "Associacao Privada",
+   "pago": 1000000,
+   "n": 1,
+   "un": [
+    [
+     "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
+     1000000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.31 - PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS",
+     1000000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1000000
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     1000000
+    ]
+   ],
+   "obj": []
+  },
+  {
+   "cnpj": "48.013.410/0001-01",
+   "nome": "INSTITUTO CULTURA PAULO MANICA",
+   "nome_receita": "INSTITUTO CULTURAL PAULO MANICA",
+   "tipo": "Associação",
+   "natureza_juridica": "Associacao Privada",
+   "pago": 1000000,
+   "n": 1,
+   "un": [
+    [
+     "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
+     1000000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.31 - PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS",
+     1000000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1000000
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     1000000
+    ]
+   ],
+   "obj": []
+  },
+  {
+   "cnpj": "48.018.539/0001-02",
+   "nome": "ILE ASE OPARA OBA BARA OMIN",
+   "nome_receita": "ILE ASE OPARA OBA BARA OMIN",
+   "tipo": "Associação",
+   "natureza_juridica": "Associacao Privada",
+   "pago": 1000000,
+   "n": 1,
+   "un": [
+    [
+     "SECRETARIA DE CULTURA E ECONOMIA CRIATIVA",
+     1000000
+    ]
+   ],
+   "nat": [
+    [
+     "3.3.90.31 - PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS",
+     1000000
+    ]
+   ],
+   "mes": {
+    "2026-12": 1000000
+   },
+   "mod": [
+    [
+     "Outros/Não Aplicável",
+     1000000
     ]
    ],
    "obj": []
