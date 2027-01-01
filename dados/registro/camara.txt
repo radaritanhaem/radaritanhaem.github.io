@@ -107,33 +107,13 @@ mesa: {'Alexandre Da Regional': '2º Secretário da Câmara', 'Arlindo Martins':
   Sessão Ordinária Nº 78/2026 chamadas: 1 [10]
   Sessão Ordinária Nº 79/2026 chamadas: 0 []
   Sessão Extraordinária Nº 17/2026 chamadas: 0 []
-ok
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [7] | ata: [1675] | DIFERENTE
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [16] | ata: [4510] | DIFERENTE
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [] | ata: [] | OK
-None | relatorio: [] | ata: [] | OK
-54ª Sessão Ordinária de 01 de junho de 2026 | relatorio: [] | ata: [] | OK
-55ª Sessão Ordinária de 15 de junho de 2026 | relatorio: [] | ata: [] | OK
-56ª Sessão Ordinária de 22 de junho de 2026 | relatorio: [] | ata: [] | OK
-57ª Sessão Ordinária de 29 de junho de 2026 | relatorio: [] | ata: [] | OK
-58ª Sessão Ordinária de 06 de julho de 2026 | relatorio: [4508] | ata: [4508] | OK
-59ª Sessão Ordinária de 13 de julho de 2026 | relatorio: [2217] | ata: [2217] | OK
-60ª Sessão Ordinária de 20 de julho de 2026 | relatorio: [] | ata: [] | OK
-61ª Sessão Ordinária de 10 de agosto de 2026 | relatorio: [1451, 2217] | ata: [1451, 2217] | OK
-62ª Sessão Ordinária de 17 de agosto de 2026 | relatorio: [] | ata: [] | OK
-63ª Sessão Ordinária de 24 de agosto de 2026 | relatorio: [1675] | ata: [1675] | OK
-65ª Sessão Ordinária de 08 de setembro de 2026 | relatorio: [4508, 4908] | ata: [4508, 4908] | OK
-66ª Sessão Ordinária de 14 de setembro de 2026 | relatorio: [] | ata: [1675] | DIFERENTE
-68ª Sessão Ordinária de 28 de setembro de 2026 | relatorio: [4508] | ata: [4508] | OK
-69ª Sessão Ordinária de 05 de outubro de 2026 | relatorio: [] | ata: [] | OK
-72ª Sessão Ordinária de 26 de outubro de 2026 | relatorio: [] | ata: [] | OK
-73ª Sessão Ordinária de 09 de novembro de 2026 | relatorio: [4508, 4511] | ata: [4508, 4511] | OK
-74ª Sessão Ordinária de 16 de novembro de 2026 | relatorio: [4908] | ata: [4908] | OK
-75ª Sessão Ordinária de 23 de novembro de 2026 | relatorio: [] | ata: [3923] | DIFERENTE
-77ª Sessão Ordinária de 09 de dezembro de 2026 | relatorio: [2217, 4908] | ata: [2217, 4908] | OK
-bate em 24 de 28 sessoes
+Traceback (most recent call last):
+  File "/home/runner/work/radaritanhaem.github.io/radaritanhaem.github.io/coletor/coletar.py", line 166, in <module>
+    main()
+  File "/home/runner/work/radaritanhaem.github.io/radaritanhaem.github.io/coletor/coletar.py", line 147, in main
+    for s in sessoes(a):
+             ^^^^^^^^^^
+  File "/home/runner/work/radaritanhaem.github.io/radaritanhaem.github.io/coletor/coletar.py", line 104, in sessoes
+    total = int(re.search(r"([\d\.]+) registros", s).group(1).replace(".", ""))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
